@@ -1,0 +1,22 @@
+{
+ "h1": "Scanner de documents",
+ "lead": "Numérisez des documents avec la caméra du téléphone ou à partir de photos : la feuille est trouvée et redressée toute seule, le papier devient blanc et le texte net, les ombres disparaissent. Plusieurs pages vont dans un seul PDF, ou en images JPEG ou PNG, dans la taille de fichier demandée par un site. Gratuit, dans le navigateur, rien n’est envoyé.",
+ "faq": [
+  [
+   "Comment numériser un document avec mon téléphone ?",
+   "Ouvrez cette page sur le téléphone, appuyez sur « Démarrer la caméra » et tenez le téléphone au-dessus de la feuille. La feuille est entourée et, dès qu’elle reste immobile un instant, la photo est prise toute seule. Posez la page suivante : elle est prise aussi. Appuyez ensuite sur « Enregistrer le PDF »."
+  ],
+  [
+   "Comment rendre un PDF numérisé plus petit que 1 Mo ou 2 Mo ?",
+   "Avant d’enregistrer, choisissez la taille dans « Taille du fichier au plus ». La qualité des images, et si besoin la taille des pages, baissent seulement autant qu’il le faut. Les pages en noir et blanc donnent les plus petits fichiers."
+  ],
+  [
+   "Et si les bords de la feuille sont mal trouvés ?",
+   "Touchez la page, puis « Coins », et faites glisser les coins sur les coins de la feuille : une loupe s’affiche sous votre doigt. « Trouver la feuille » la cherche à nouveau, et « L’image entière » garde la photo telle quelle."
+  ],
+  [
+   "Mes documents sont-ils envoyés quelque part ?",
+   "Non. Tout se fait sur votre appareil. Les pages sont gardées seulement dans ce navigateur, pour que vous puissiez les retrouver après avoir fermé la page, et le fichier est enregistré seulement là où vous le choisissez."
+  ]
+ ]
+}

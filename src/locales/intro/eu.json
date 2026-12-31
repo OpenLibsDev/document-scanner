@@ -1,0 +1,22 @@
+{
+ "h1": "Dokumentu-eskanerra",
+ "lead": "Eskaneatu dokumentuak telefonoaren kamerarekin edo argazkietatik: orria berez aurkitu eta zuzentzen da, papera zuri geratzen da eta testua garbi, itzalik gabe. Orrialde asko PDF bakar batean, edo JPEG edo PNG irudietan, webgune batek eskatzen duen fitxategi-tamainaren barruan. Doan, nabigatzailean, ezer igo gabe.",
+ "faq": [
+  [
+   "Nola eskaneatzen dut dokumentu bat telefonoarekin?",
+   "Ireki orri hau telefonoan, sakatu «Piztu kamera» eta eutsi telefonoari orriaren gainean. Orria inguru batekin markatzen da, eta une batez geldi geratu bezain laster, argazkia berez ateratzen da. Jarri hurrengo orrialdea, eta hura ere ateratzen da. Ondoren, sakatu «Gorde PDFa»."
+  ],
+  [
+   "Nola egin eskaneatutako PDF bat 1 MB edo 2 MB baino txikiagoa?",
+   "Gorde aurretik, aukeratu tamaina «Fitxategiaren gehieneko tamaina» eremuan. Irudien kalitatea eta, behar izanez gero, orrialdeen tamaina fitxategia sartzeko behar adina bakarrik jaisten dira. Zuri-beltzeko orrialdeek ematen dituzte fitxategi txikienak."
+  ],
+  [
+   "Eta orriaren ertzak gaizki aurkitu badira?",
+   "Ukitu orrialdea, gero «Izkinak», eta arrastatu izkinak orriaren izkinetara: hatzaren azpian lupa bat agertzen da. «Bilatu orria» aukerak berriro bilatzen du, eta «Irudi osoa» aukerak argazkia dagoen bezala uzten du."
+  ],
+  [
+   "Nire dokumentuak nonbaitera igotzen dira?",
+   "Ez. Dena zure gailuan egiten da. Orrialdeak nabigatzaile honetan bakarrik gordetzen dira, fitxa itxi ondoren berreskuratu ahal izateko, eta fitxategia zuk aukeratzen duzun lekuan bakarrik gordetzen da."
+  ]
+ ]
+}

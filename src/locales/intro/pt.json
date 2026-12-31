@@ -1,0 +1,22 @@
+{
+ "h1": "Digitalizador de documentos",
+ "lead": "Digitalize documentos com a câmara do telemóvel ou a partir de fotos: a folha é encontrada e endireitada sozinha, o papel fica branco e o texto nítido, as sombras desaparecem. Muitas páginas num só PDF, ou em imagens JPEG ou PNG, dentro do tamanho de ficheiro que um site pede. Grátis, no navegador, nada é enviado.",
+ "faq": [
+  [
+   "Como digitalizo um documento com o telemóvel?",
+   "Abra esta página no telemóvel, prima «Ligar a câmara» e segure o telemóvel por cima da folha. A folha é contornada e, assim que fica imóvel por um instante, a foto é tirada sozinha. Coloque a página seguinte e também ela é tirada. Depois prima «Guardar PDF»."
+  ],
+  [
+   "Como faço um PDF digitalizado com menos de 1 MB ou 2 MB?",
+   "Antes de guardar, escolha o tamanho em «Tamanho máximo do ficheiro». A qualidade das imagens e, se for preciso, o tamanho das páginas descem só o necessário para caber. As páginas a preto e branco dão os ficheiros mais pequenos."
+  ],
+  [
+   "E se os limites da folha forem mal encontrados?",
+   "Toque na página, depois em «Cantos», e arraste os cantos para os cantos da folha: aparece uma lupa debaixo do dedo. «Encontrar a folha» procura-a de novo, e «A imagem inteira» mantém a foto tal como está."
+  ],
+  [
+   "Os meus documentos são enviados para algum lado?",
+   "Não. Tudo é feito no seu dispositivo. As páginas ficam guardadas só neste navegador, para que as possa recuperar depois de fechar a página, e o ficheiro é guardado só onde escolher."
+  ]
+ ]
+}

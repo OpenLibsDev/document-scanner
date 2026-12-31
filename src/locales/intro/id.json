@@ -1,0 +1,22 @@
+{
+ "h1": "Pemindai dokumen",
+ "lead": "Pindai dokumen dengan kamera ponsel atau dari foto: kertas ditemukan dan diluruskan secara otomatis, kertas menjadi putih dan teks tajam, tanpa bayangan. Banyak halaman dalam satu PDF, atau dalam gambar JPEG atau PNG, dalam batas ukuran file yang diminta sebuah situs. Gratis, di peramban, tanpa mengunggah apa pun.",
+ "faq": [
+  [
+   "Bagaimana cara memindai dokumen dengan ponsel?",
+   "Buka halaman ini di ponsel, tekan “Nyalakan kamera”, dan pegang ponsel di atas kertas. Kertas diberi garis tepi dan, begitu diam sejenak, foto diambil otomatis. Letakkan halaman berikutnya dan halaman itu juga dipotret. Lalu tekan “Simpan PDF”."
+  ],
+  [
+   "Bagaimana membuat PDF hasil pindaian lebih kecil dari 1 MB atau 2 MB?",
+   "Sebelum menyimpan, pilih ukurannya di “Ukuran file maksimum”. Kualitas gambar dan, jika perlu, ukuran halaman hanya diturunkan seperlunya agar file muat. Halaman hitam putih menghasilkan file terkecil."
+  ],
+  [
+   "Bagaimana jika tepi kertas ditemukan dengan salah?",
+   "Ketuk halaman, lalu “Sudut”, dan seret sudut-sudutnya ke sudut kertas: kaca pembesar muncul di bawah jari Anda. “Cari kertas” mencarinya lagi, dan “Seluruh gambar” membiarkan foto apa adanya."
+  ],
+  [
+   "Apakah dokumen saya diunggah ke suatu tempat?",
+   "Tidak. Semuanya dikerjakan di perangkat Anda. Halaman hanya disimpan di peramban ini agar bisa dipulihkan setelah tab ditutup, dan file hanya disimpan di tempat yang Anda pilih."
+  ]
+ ]
+}

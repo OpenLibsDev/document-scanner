@@ -1,0 +1,32 @@
+{
+ "sections": [
+  [
+   "Začínáme",
+   "Stiskněte „Zapnout fotoaparát“ a držte telefon nad listem papíru, nebo stiskněte „Otevřít fotky nebo PDF“ a přidejte fotky dokumentů, které už máte (i několik najednou), nebo stránky PDF. Soubory můžete také přetáhnout na skener nebo vložit obrázek klávesami Ctrl+V. Z každé fotky se stane stránka: list se sám najde, narovná a vyčistí. Klávesy: mezerník pořídí snímek, když je fotoaparát zapnutý, Esc fotoaparát vypne, Ctrl+O otevře fotky."
+  ],
+  [
+   "Focení fotoaparátem",
+   "Nalezený list je na obrazu z fotoaparátu obtažený. Když je tlačítko „A“ zapnuté, snímek se pořídí sám, jakmile list asi sekundu zůstane v klidu: obrys se vyplní zelenou a ozve se cvaknutí. Pak položte další stránku: vyfotí se, jakmile bude v klidu. Vypněte „A“, chcete-li každý snímek pořizovat kulatým tlačítkem. Malý obrázek dole ukazuje poslední stránku a počet stránek; až budete hotovi, klepněte na něj. Nejlepší stránky vzniknou při dobrém světle bez ostrého stínu telefonu, s celým listem v záběru, s telefonem drženým rovně nad ním a s pozadím tmavším než papír. Tlačítko svítilny se objeví, když ji fotoaparát má."
+  ],
+  [
+   "Stránky",
+   "Stránky jsou seřazené. Klepnutím na stránku ji zobrazíte zvětšenou. Stránku přetáhněte za úchyt na jiné místo (myší lze přetahovat přímo stránku). Pod každou stránkou: otočení, rohy, smazání. V okně stránky: předchozí a další, otočení doleva nebo doprava, vlastní režim, posunutí dopředu nebo dozadu, smazání. Klávesy v okně: ← a → přepínají stránky, R otáčí, Delete maže, C otevře rohy. V seznamu se stránka s fokusem posouvá klávesami Alt+← a Alt+→ a Delete ji smaže. Žlutá značka na stránce znamená, že na fotce nebyl nalezen žádný list a stránkou je celý obrázek: zkontrolujte její rohy."
+  ],
+  [
+   "Rohy stránky",
+   "„Rohy“ ukazují fotku se čtyřmi rohy listu. Přetáhněte roh na roh listu: lupa ukazuje místo pod prstem třikrát zvětšené. Přetažením středu hrany posunete celou hranu. Roh s fokusem se posouvá šipkami (s klávesou Shift desetkrát rychleji). „Najít list“ hledá list znovu, „Celý obrázek“ vezme fotku tak, jak je (snímek obrazovky, sken). „Použít“ stránku vytvoří znovu; „Zrušit“ ji nechá, jak byla."
+  ],
+  [
+   "Vzhled stránek",
+   "Barevný režim udělá papír bílým a odstraní stíny i nádech světla, přičemž razítka, barevné podpisy a fotky si ponechají své barvy. Šedý dává odstíny šedi: hodí se pro tužku a slabý tisk. Černobílý dává ostrý černý text na bílé stránce a nejmenší soubory; fotky na stránce jsou vykreslené jemnými tečkami jako v novinách. Jak bylo vyfoceno stránku jen narovná. Režim zvolený v nastavení platí pro všechny stránky; stránka může mít vlastní, zvolený v jejím okně. Velikost papíru: při volbě „Podle tvaru listu“ dostane list blízký formátu A4, A5, Letter nebo Legal přesně tento tvar (a PDF tuto velikost stránky); „Jak bylo změřeno“ ponechá tvar účtenek a vizitek beze změny."
+  ],
+  [
+   "Ukládání",
+   "PDF uloží všechny stránky do jednoho souboru. JPEG a PNG dají jeden obrázek na stránku; více stránek se uloží do jednoho archivu ZIP. „Největší velikost souboru“ („Největší velikost každého obrázku“ u JPEG a PNG) vtěsná soubor do limitu webu nebo e-mailu: nejdřív klesne kvalita obrázků a velikost stránek jen v případě potřeby. Zde je 1 MB 1 000 000 bajtů, takže se soubor vejde, ať web počítá jakkoli. Pokud soubor tak malý být nemůže, dozvíte se to: pomůže černobílý režim nebo méně stránek. Název souboru si zvolíte sami. „Otevřít v jiné aplikaci“ předá soubor dál, například do editoru PDF k podepsání nebo doplnění textu."
+  ],
+  [
+   "Vaše práce a soukromí",
+   "Zpět a Znovu (Ctrl+Z, Ctrl+Y) procházejí každou změnu: přidané, smazané, přesunuté a otočené stránky, jejich rohy a režimy. Během práce se stránky ukládají v tomto prohlížeči: po zavření karty je vrátí „Obnovit“ na úvodní obrazovce (nebo „Obnovit neuloženou práci“ v okně „Import“). Prohlížeč se jednou zeptá, zda tento web smí používat fotoaparát. Vše probíhá ve vašem zařízení: žádná fotka ani stránka ho neopustí."
+  ]
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "h1": "Scaner de documente",
+ "lead": "Scanați documente cu camera telefonului sau din fotografii: foaia este găsită și îndreptată de la sine, hârtia devine albă, iar textul clar, fără umbre. Multe pagini într-un singur PDF sau în imagini JPEG ori PNG, în limita dimensiunii de fișier cerute de un site. Gratuit, în browser, nimic nu este încărcat.",
+ "faq": [
+  [
+   "Cum scanez un document cu telefonul?",
+   "Deschideți această pagină pe telefon, apăsați „Pornește camera” și țineți telefonul deasupra foii. Foaia este conturată și, imediat ce stă nemișcată o clipă, fotografia se face singură. Puneți pagina următoare și este fotografiată și ea. Apoi apăsați „Salvează PDF”."
+  ],
+  [
+   "Cum fac un PDF scanat mai mic de 1 MB sau 2 MB?",
+   "Înainte de salvare, alegeți dimensiunea în „Dimensiunea maximă a fișierului”. Calitatea imaginilor și, dacă e nevoie, dimensiunea paginilor scad doar cât trebuie ca fișierul să încapă. Paginile alb-negru dau cele mai mici fișiere."
+  ],
+  [
+   "Ce fac dacă marginile foii au fost găsite greșit?",
+   "Atingeți pagina, apoi „Colțuri”, și trageți colțurile pe colțurile foii: sub deget apare o lupă. „Găsește foaia” o caută din nou, iar „Întreaga imagine” lasă fotografia așa cum este."
+  ],
+  [
+   "Documentele mele sunt încărcate undeva?",
+   "Nu. Totul se face pe dispozitivul dumneavoastră. Paginile sunt păstrate doar în acest browser, ca să le puteți recupera după închiderea filei, iar fișierul este salvat doar unde alegeți."
+  ]
+ ]
+}

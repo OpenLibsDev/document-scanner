@@ -1,0 +1,32 @@
+{
+ "sections": [
+  [
+   "Primii pași",
+   "Apăsați „Pornește camera” și țineți telefonul deasupra unei foi de hârtie sau apăsați „Deschide fotografii sau un PDF” pentru a adăuga fotografii cu documente pe care le aveți deja (mai multe deodată) ori paginile unui PDF. Puteți și să plasați fișiere pe scaner sau să lipiți o imagine cu Ctrl+V. Fiecare fotografie devine o pagină: foaia este găsită, îndreptată și curățată de la sine. Taste: Spațiu face o fotografie cât timp camera este pornită, Esc oprește camera, Ctrl+O deschide fotografii."
+  ],
+  [
+   "Fotografierea cu camera",
+   "Foaia găsită este conturată pe imaginea camerei. Când butonul „A” este activ, fotografia se face singură imediat ce foaia stă nemișcată cam o secundă: conturul se umple cu verde și se aude un clic. Apoi puneți pagina următoare: este fotografiată imediat ce se oprește. Dezactivați „A” pentru a face fiecare fotografie cu butonul rotund. Imaginea mică de jos arată ultima pagină și câte sunt; atingeți-o când ați terminat. Pentru cele mai bune pagini: lumină bună fără umbra puternică a telefonului, toată foaia în imagine, telefonul drept deasupra ei și un fundal mai închis decât hârtia. Butonul lanternei apare dacă are camera una."
+  ],
+  [
+   "Paginile",
+   "Paginile sunt în ordine. Atingeți o pagină pentru a o vedea mare. Trageți o pagină de mâner în alt loc (cu mouse-ul se poate trage chiar pagina). Sub fiecare pagină: rotire, colțuri, ștergere. În fereastra unei pagini: anterioara și următoarea, rotire la stânga sau la dreapta, modul ei, mutare mai înainte sau mai încolo, ștergere. Taste acolo: ← și → schimbă pagina, R rotește, Delete șterge, C deschide colțurile. În listă, pagina selectată se mută cu Alt+← și Alt+→, iar Delete o șterge. Un semn galben pe o pagină înseamnă că în fotografie nu s-a găsit nicio foaie și întreaga imagine este pagina: verificați-i colțurile."
+  ],
+  [
+   "Colțurile unei pagini",
+   "„Colțuri” arată fotografia cu cele patru colțuri ale foii. Trageți un colț pe colțul foii: o lupă arată locul de sub deget de trei ori mai mare. Trageți mijlocul unei margini pentru a muta toată marginea. Colțul selectat se mută cu tastele săgeți (cu Shift, de zece ori mai repede). „Găsește foaia” caută din nou foaia, „Întreaga imagine” ia fotografia așa cum este (o captură de ecran, o scanare). „Aplică” reface pagina; „Renunță” o lasă cum era."
+  ],
+  [
+   "Aspectul paginilor",
+   "Color face hârtia albă și elimină umbrele și nuanța luminii, în timp ce ștampilele, semnăturile colorate și fotografiile își păstrează culorile. Gri dă nuanțe de gri: bun pentru creion și tipar palid. Alb-negru dă text negru clar pe o pagină albă și cele mai mici fișiere; fotografiile de pe pagină sunt redate cu puncte fine, ca într-un ziar. Ca în fotografie doar îndreaptă pagina. Modul ales în setări se aplică tuturor paginilor; o pagină poate avea modul ei, ales în fereastra ei. Dimensiunea hârtiei: cu „După forma foii”, o foaie apropiată de A4, A5, Letter sau Legal primește exact acea formă (iar PDF-ul acea dimensiune de pagină); „Cum a fost măsurată” păstrează forma bonurilor și a cărților de vizită neschimbată."
+  ],
+  [
+   "Salvarea",
+   "PDF pune toate paginile într-un singur fișier. JPEG și PNG dau o imagine pe pagină; mai multe pagini se salvează într-o singură arhivă ZIP. „Dimensiunea maximă a fișierului” („Dimensiunea maximă a fiecărei imagini” pentru JPEG și PNG) încadrează fișierul în limita unui site sau a unui e-mail: mai întâi scade calitatea imaginilor, iar dimensiunea paginilor doar dacă este nevoie. Aici 1 MB înseamnă 1.000.000 de octeți, așa că fișierul încape oricum ar număra site-ul. Dacă nu poate deveni atât de mic, veți fi anunțat: ajută alb-negru sau mai puține pagini. Numele fișierului îl alegeți dumneavoastră. „Deschide în altă aplicație” transmite fișierul mai departe, de exemplu editorului PDF, pentru a-l semna sau a adăuga text."
+  ],
+  [
+   "Munca dumneavoastră și confidențialitatea",
+   "Anulează și Refă (Ctrl+Z, Ctrl+Y) parcurg fiecare modificare: pagini adăugate, șterse, mutate și rotite, colțurile și modurile lor. În timp ce lucrați, paginile sunt păstrate în acest browser: după închiderea filei, „Restaurează” de pe ecranul de pornire (sau „Restaurează lucrul nesalvat” din fereastra „Importă”) le aduce înapoi. Browserul întreabă o singură dată dacă acest site poate folosi camera. Totul se face pe dispozitivul dumneavoastră: nicio fotografie și nicio pagină nu pleacă de pe el."
+  ]
+ ]
+}

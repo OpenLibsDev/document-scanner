@@ -1,0 +1,22 @@
+{
+ "h1": "Belge tarayıcı",
+ "lead": "Belgeleri telefon kamerasıyla veya fotoğraflardan tarayın: kâğıt kendiliğinden bulunur ve düzeltilir, kâğıt beyazlar, metin netleşir, gölgeler kaybolur. Birçok sayfa tek bir PDF'de ya da JPEG veya PNG görüntülerde, bir sitenin istediği dosya boyutu içinde. Ücretsiz, tarayıcıda, hiçbir şey yüklenmez.",
+ "faq": [
+  [
+   "Telefonla bir belgeyi nasıl tararım?",
+   "Bu sayfayı telefonunuzda açın, “Kamerayı başlat” düğmesine basın ve telefonu kâğıdın üzerinde tutun. Kâğıt bir çerçeveyle işaretlenir ve bir an sabit kalır kalmaz fotoğraf kendiliğinden çekilir. Sonraki sayfayı koyun, o da çekilir. Ardından “PDF kaydet” düğmesine basın."
+  ],
+  [
+   "Taranmış bir PDF'yi 1 MB veya 2 MB'ın altına nasıl indiririm?",
+   "Kaydetmeden önce “En büyük dosya boyutu” alanından boyutu seçin. Görüntü kalitesi ve gerekirse sayfaların boyutu, dosya sığacak kadar düşer. En küçük dosyaları siyah beyaz sayfalar verir."
+  ],
+  [
+   "Kâğıdın kenarları yanlış bulunursa ne olur?",
+   "Sayfaya, ardından “Köşeler” düğmesine dokunun ve köşeleri kâğıdın köşelerine sürükleyin: parmağınızın altında bir büyüteç belirir. “Kâğıdı bul” onu yeniden arar, “Görüntünün tamamı” ise fotoğrafı olduğu gibi bırakır."
+  ],
+  [
+   "Belgelerim bir yere yükleniyor mu?",
+   "Hayır. Her şey sizin cihazınızda yapılır. Sayfalar, sekmeyi kapattıktan sonra geri alabilmeniz için yalnızca bu tarayıcıda saklanır ve dosya yalnızca sizin seçtiğiniz yere kaydedilir."
+  ]
+ ]
+}

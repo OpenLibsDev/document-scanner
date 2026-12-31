@@ -1,0 +1,32 @@
+{
+ "sections": [
+  [
+   "Na początek",
+   "Naciśnij „Włącz aparat” i trzymaj telefon nad kartką papieru albo naciśnij „Otwórz zdjęcia lub PDF”, aby dodać zdjęcia dokumentów, które już masz (kilka naraz), albo strony pliku PDF. Możesz też upuścić pliki na skaner lub wkleić obraz skrótem Ctrl+V. Każde zdjęcie staje się stroną: kartka sama zostaje znaleziona, wyprostowana i oczyszczona. Klawisze: Spacja robi zdjęcie, gdy aparat jest włączony, Esc wyłącza aparat, Ctrl+O otwiera zdjęcia."
+  ],
+  [
+   "Zdjęcia aparatem",
+   "Znaleziona kartka jest obrysowana na obrazie z aparatu. Gdy przycisk „A” jest włączony, zdjęcie robi się samo, gdy tylko kartka przez około sekundę się nie rusza: obrys wypełnia się zielenią i słychać kliknięcie. Potem połóż następną stronę: zostanie sfotografowana, gdy tylko znieruchomieje. Wyłącz „A”, aby robić każde zdjęcie okrągłym przyciskiem. Mały obraz na dole pokazuje ostatnią stronę i liczbę stron; dotknij go, gdy skończysz. Najlepsze strony wychodzą przy dobrym świetle bez ostrego cienia telefonu, gdy cała kartka jest w kadrze, telefon jest trzymany prosto nad nią, a tło jest ciemniejsze od papieru. Przycisk latarki pojawia się, gdy aparat ją ma."
+  ],
+  [
+   "Strony",
+   "Strony są ułożone po kolei. Dotknij strony, aby zobaczyć ją w powiększeniu. Przeciągnij stronę za uchwyt w inne miejsce (myszą można przeciągać samą stronę). Pod każdą stroną: obrót, narożniki, usuwanie. W oknie strony: poprzednia i następna, obrót w lewo lub w prawo, własny tryb, przeniesienie wcześniej lub dalej, usuwanie. Klawisze w oknie: ← i → przełączają strony, R obraca, Delete usuwa, C otwiera narożniki. Na liście stronę z fokusem przenosi się skrótami Alt+← i Alt+→, a Delete ją usuwa. Żółty znak na stronie oznacza, że na zdjęciu nie znaleziono kartki i stroną jest cały obraz: sprawdź jej narożniki."
+  ],
+  [
+   "Narożniki strony",
+   "„Narożniki” pokazuje zdjęcie z czterema narożnikami kartki. Przeciągnij narożnik do narożnika kartki: lupa pokazuje miejsce pod palcem trzy razy większe. Przeciągnij środek krawędzi, aby przesunąć całą krawędź. Narożnik z fokusem przesuwa się klawiszami strzałek (z Shiftem dziesięć razy szybciej). „Znajdź kartkę” szuka kartki od nowa, „Cały obraz” bierze zdjęcie bez zmian (zrzut ekranu, skan). „Zastosuj” tworzy stronę od nowa; „Anuluj” zostawia ją bez zmian."
+  ],
+  [
+   "Wygląd stron",
+   "Kolor wybiela papier i usuwa cienie oraz zabarwienie światła, a pieczątki, kolorowe podpisy i zdjęcia zachowują swoje kolory. Szarość daje odcienie szarości: dobra do ołówka i bladego wydruku. Czarno-biały daje wyraźny czarny tekst na białej stronie i najmniejsze pliki; zdjęcia na stronie są oddane drobnymi kropkami, jak w gazecie. Jak na zdjęciu tylko prostuje stronę. Tryb wybrany w ustawieniach dotyczy wszystkich stron; strona może mieć własny, wybrany w jej oknie. Rozmiar papieru: przy „Według kształtu kartki” kartka bliska formatowi A4, A5, Letter lub Legal dostaje dokładnie ten kształt (a PDF ten rozmiar strony); „Jak zmierzono” zachowuje kształt paragonów i wizytówek bez zmian."
+  ],
+  [
+   "Zapisywanie",
+   "PDF zapisuje wszystkie strony w jednym pliku. JPEG i PNG dają jeden obraz na stronę; kilka stron trafia do jednego archiwum ZIP. „Maksymalny rozmiar pliku” („Maksymalny rozmiar każdego obrazu” dla JPEG i PNG) mieści plik w limicie witryny lub poczty e-mail: najpierw obniża się jakość obrazów, a rozmiar stron tylko wtedy, gdy trzeba. Tutaj 1 MB to 1 000 000 bajtów, więc plik zmieści się bez względu na to, jak liczy witryna. Jeśli nie da się zejść tak nisko, pojawi się informacja: pomaga tryb czarno-biały albo mniej stron. Nazwę pliku możesz wybrać. „Otwórz w innej aplikacji” przekazuje plik dalej, na przykład do edytora PDF, aby go podpisać lub dodać tekst."
+  ],
+  [
+   "Twoja praca i prywatność",
+   "Cofnij i Ponów (Ctrl+Z, Ctrl+Y) przechodzą przez każdą zmianę: dodane, usunięte, przeniesione i obrócone strony, ich narożniki i tryby. Podczas pracy strony są zachowywane w tej przeglądarce: po zamknięciu karty „Przywróć” na ekranie startowym (albo „Przywróć niezapisaną pracę” w oknie „Import”) przywraca je. Przeglądarka raz pyta, czy ta witryna może używać aparatu. Wszystko dzieje się na twoim urządzeniu: żadne zdjęcie ani żadna strona go nie opuszcza."
+  ]
+ ]
+}

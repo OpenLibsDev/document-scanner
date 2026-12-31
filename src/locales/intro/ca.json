@@ -1,0 +1,22 @@
+{
+ "h1": "Escàner de documents",
+ "lead": "Escanegeu documents amb la càmera del mòbil o des de fotos: el full es troba i s’adreça sol, el paper queda blanc i el text nítid, sense ombres. Moltes pàgines en un sol PDF, o en imatges JPEG o PNG, dins de la mida de fitxer que demana un lloc web. Gratuït, al navegador, sense pujar res.",
+ "faq": [
+  [
+   "Com escanejo un document amb el mòbil?",
+   "Obriu aquesta pàgina al mòbil, premeu «Engega la càmera» i sostingueu el mòbil damunt del full. El full es marca amb un contorn i, tan bon punt queda quiet un moment, la foto es fa sola. Poseu-hi la pàgina següent i també es fotografia. Després premeu «Desa el PDF»."
+  ],
+  [
+   "Com faig que un PDF escanejat ocupi menys d’1 MB o 2 MB?",
+   "Abans de desar, trieu la mida a «Mida màxima del fitxer». La qualitat de les imatges i, si cal, la mida de les pàgines baixen només el necessari perquè hi càpiga. Les pàgines en blanc i negre donen els fitxers més petits."
+  ],
+  [
+   "I si les vores del full s’han trobat malament?",
+   "Toqueu la pàgina, després «Cantonades», i arrossegueu les cantonades fins a les cantonades del full: sota el dit apareix una lupa. «Troba el full» el torna a cercar, i «La imatge sencera» deixa la foto tal com és."
+  ],
+  [
+   "Es pugen els meus documents a algun lloc?",
+   "No. Tot es fa al vostre dispositiu. Les pàgines es conserven només en aquest navegador, perquè les pugueu recuperar després de tancar la pestanya, i el fitxer es desa només on trieu."
+  ]
+ ]
+}

@@ -1,0 +1,86 @@
+{
+  "name": "@openlibsdev/document-scanner",
+  "version": "1.0.0",
+  "description": "Turns a photo of a sheet of paper into a clean, straight page, right in the browser: finds the sheet's four corners (also shot at an angle, on a busy table), straightens it to its true shape (A4, Letter…), makes the paper white and the text dark with the shadows taken away, and saves the pages as one PDF or as JPEG or PNG pictures within a file size you set. With the camera it finds the sheet live and can take the picture by itself once the sheet holds still. No dependencies; the work runs in a worker; the pictures never leave the device.",
+  "type": "module",
+  "main": "./src/document-scanner.js",
+  "module": "./src/document-scanner.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./src/document-scanner.js"
+    },
+    "./ui": {
+      "types": "./ui.d.ts",
+      "import": "./src/document-scanner_ui.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "demo",
+    "index.d.ts",
+    "ui.d.ts",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node scripts/check.mjs"
+  },
+  "keywords": [
+    "openlibs",
+    "browser",
+    "esm",
+    "document-scanner",
+    "scanner",
+    "scan",
+    "pdf",
+    "camera",
+    "edge-detection",
+    "perspective-correction",
+    "deskew",
+    "shadow-removal",
+    "receipt-scanner",
+    "image-processing",
+    "jpeg",
+    "png",
+    "bootstrap",
+    "i18n"
+  ],
+  "license": "MIT",
+  "author": {
+    "name": "OpenLibs",
+    "url": "https://openlibs.dev"
+  },
+  "homepage": "https://openlibs.dev/en/lib/document-scanner/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/OpenLibsDev/document-scanner.git"
+  },
+  "bugs": {
+    "url": "https://github.com/OpenLibsDev/document-scanner/issues"
+  },
+  "peerDependencies": {
+    "@openlibsdev/app-kit": "^1.1.0",
+    "@openlibsdev/image-forge": "^1.1.0",
+    "@openlibsdev/pdf-editor": "^1.1.0",
+    "bootstrap": "^5.3.0"
+  },
+  "peerDependenciesMeta": {
+    "@openlibsdev/app-kit": {
+      "optional": true
+    },
+    "@openlibsdev/image-forge": {
+      "optional": true
+    },
+    "@openlibsdev/pdf-editor": {
+      "optional": true
+    },
+    "bootstrap": {
+      "optional": true
+    }
+  }
+}

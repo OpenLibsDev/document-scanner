@@ -1,0 +1,32 @@
+{
+ "sections": [
+  [
+   "Başlarken",
+   "“Kamerayı başlat” düğmesine basıp telefonu bir kâğıdın üzerinde tutun ya da elinizdeki belge fotoğraflarını (aynı anda birkaç tane) veya bir PDF'nin sayfalarını eklemek için “Fotoğraf veya PDF aç” düğmesine basın. Dosyaları uygulamanın üzerine de bırakabilir ya da Ctrl+V ile bir görüntü yapıştırabilirsiniz. Her fotoğraf bir sayfa olur: kâğıt kendiliğinden bulunur, düzeltilir ve temizlenir. Tuşlar: kamera açıkken Boşluk fotoğraf çeker, Esc kamerayı durdurur, Ctrl+O fotoğraf açar."
+  ],
+  [
+   "Kamerayla çekim",
+   "Bulunan kâğıt, kamera görüntüsünde bir çerçeveyle işaretlenir. “A” düğmesi açıkken kâğıt yaklaşık bir saniye sabit kalır kalmaz fotoğraf kendiliğinden çekilir: çerçeve yeşille dolar ve bir tık sesi duyulur. Ardından sonraki sayfayı koyun: o da durur durmaz çekilir. Her fotoğrafı yuvarlak düğmeyle çekmek için “A” düğmesini kapatın. Alttaki küçük görüntü son sayfayı ve sayfa sayısını gösterir; bitirince ona dokunun. En iyi sayfalar için: telefonun sert gölgesi olmadan iyi ışık, kâğıdın tamamı görüntüde, telefon kâğıdın tam üstünde ve kâğıttan koyu bir zemin. Kameranın feneri varsa fener düğmesi görünür."
+  ],
+  [
+   "Sayfalar",
+   "Sayfalar sırayla durur. Büyük görmek için bir sayfaya dokunun. Bir sayfayı tutamacından başka bir yere sürükleyin (fareyle sayfanın kendisi de sürüklenebilir). Her sayfanın altında: döndürme, köşeler, silme. Bir sayfanın penceresinde: önceki ve sonraki, sola veya sağa döndürme, sayfanın kendi modu, öne veya arkaya taşıma, silme. Oradaki tuşlar: ← ve → sayfa değiştirir, R döndürür, Delete siler, C köşeleri açar. Listede odaktaki sayfa Alt+← ve Alt+→ ile taşınır, Delete onu siler. Bir sayfadaki sarı işaret, fotoğrafta kâğıt bulunamadığını ve görüntünün tamamının sayfa olduğunu gösterir: köşelerini kontrol edin."
+  ],
+  [
+   "Bir sayfanın köşeleri",
+   "“Köşeler”, fotoğrafı kâğıdın dört köşesiyle gösterir. Bir köşeyi kâğıdın köşesine sürükleyin: büyüteç, parmağınızın altındaki yeri üç kat büyük gösterir. Bir kenarın ortasını sürükleyerek kenarın tamamını taşıyın. Odaktaki köşe ok tuşlarıyla taşınır (Shift ile on kat hızlı). “Kâğıdı bul” kâğıdı yeniden arar, “Görüntünün tamamı” fotoğrafı olduğu gibi alır (ekran görüntüsü, tarama). “Uygula” sayfayı yeniden oluşturur; “İptal” onu olduğu gibi bırakır."
+  ],
+  [
+   "Sayfaların görünümü",
+   "Renkli, kâğıdı beyaz yapar ve gölgeleri ve ışığın renk tonunu giderir; kaşeler, renkli imzalar ve fotoğraflar ise renklerini korur. Gri, gri tonlar verir: kurşun kalem ve soluk baskı için uygundur. Siyah beyaz, beyaz sayfa üzerinde net siyah metin ve en küçük dosyaları verir; sayfadaki fotoğraflar gazetedeki gibi ince noktalarla gösterilir. Çekildiği gibi yalnızca sayfayı düzeltir. Ayarlarda seçilen mod tüm sayfalar için geçerlidir; bir sayfanın, kendi penceresinde seçilen kendi modu olabilir. Kâğıt boyutu: “Kâğıdın şekline göre” seçiliyken A4, A5, Letter veya Legal boyutuna yakın bir kâğıt tam olarak o şekli (PDF de o sayfa boyutunu) alır; “Ölçüldüğü gibi” fişlerin ve kartvizitlerin şeklini olduğu gibi korur."
+  ],
+  [
+   "Kaydetme",
+   "PDF tüm sayfaları tek bir dosyaya koyar. JPEG ve PNG sayfa başına bir görüntü verir; birden çok sayfa tek bir ZIP arşivine kaydedilir. “En büyük dosya boyutu” (JPEG ve PNG için “Her görüntünün en büyük boyutu”) dosyayı bir sitenin veya e-postanın sınırına sığdırır: önce görüntü kalitesi düşer, sayfaların boyutu ise yalnızca gerekirse küçülür. Burada 1 MB, 1.000.000 bayttır; böylece site nasıl sayarsa saysın dosya sığar. Dosya bu kadar küçülemezse size bildirilir: siyah beyaz mod veya daha az sayfa işe yarar. Dosya adını siz seçersiniz. “Başka bir uygulamada aç” dosyayı aktarır; örneğin imzalamak veya metin eklemek için PDF düzenleyiciye."
+  ],
+  [
+   "Çalışmanız ve gizlilik",
+   "Geri al ve Yinele (Ctrl+Z, Ctrl+Y) her değişikliği dolaşır: eklenen, silinen, taşınan ve döndürülen sayfalar, bunların köşeleri ve modları. Siz çalışırken sayfalar bu tarayıcıda saklanır: sekmeyi kapattıktan sonra başlangıç ekranındaki “Geri yükle” (veya “İçe aktar” penceresindeki “Kaydedilmemiş çalışmayı geri yükle”) onları geri getirir. Tarayıcı, bu sitenin kamerayı kullanıp kullanamayacağını bir kez sorar. Her şey sizin cihazınızda yapılır: hiçbir fotoğraf ve hiçbir sayfa cihazdan çıkmaz."
+  ]
+ ]
+}

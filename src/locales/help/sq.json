@@ -1,0 +1,32 @@
+{
+ "sections": [
+  [
+   "Si të filloni",
+   "Shtypni «Ndiz kamerën» dhe mbajeni telefonin mbi një fletë letre, ose shtypni «Hap foto ose një PDF» për të shtuar foto dokumentesh që i keni tashmë (disa njëherësh) ose faqet e një PDF-je. Mund të lëshoni edhe skedarë mbi skanerin ose të ngjitni një figurë me Ctrl+V. Çdo foto bëhet një faqe: fleta gjendet, drejtohet dhe pastrohet vetë. Tastet: Hapësira bën një foto ndërsa kamera është e ndezur, Esc fik kamerën, Ctrl+O hap foto."
+  ],
+  [
+   "Fotografimi me kamerë",
+   "Fleta e gjetur shënohet me një kornizë mbi pamjen e kamerës. Kur butoni «A» është aktiv, fotoja bëhet vetë sapo fleta të qëndrojë pa lëvizur rreth një sekondë: korniza mbushet me të gjelbër dhe dëgjohet një klik. Pastaj vendosni faqen tjetër: fotografohet sapo të ndalojë. Çaktivizoni «A» për ta bërë çdo foto me butonin e rrumbullakët. Figura e vogël poshtë tregon faqen e fundit dhe sa faqe janë; prekeni kur të mbaroni. Për faqet më të mira: dritë e mirë pa hijen e fortë të telefonit, e gjithë fleta në pamje, telefoni drejt mbi të dhe një sfond më i errët se letra. Butoni i elektrikut të dorës shfaqet nëse kamera ka një të tillë."
+  ],
+  [
+   "Faqet",
+   "Faqet janë me radhë. Prekni një faqe për ta parë të madhe. Tërhiqni një faqe nga doreza në një vend tjetër (me miun mund të tërhiqet vetë faqja). Poshtë çdo faqeje: rrotullimi, këndet, fshirja. Në dritaren e një faqeje: e mëparshmja dhe tjetra, rrotullimi majtas ose djathtas, mënyra e vet, zhvendosja më përpara ose më pas, fshirja. Tastet atje: ← dhe → ndërrojnë faqen, R rrotullon, Delete fshin, C hap këndet. Në listë, faqja e zgjedhur zhvendoset me Alt+← dhe Alt+→, dhe Delete e fshin. Një shenjë e verdhë mbi një faqe do të thotë se në foto nuk u gjet asnjë fletë dhe e gjithë figura është faqja: kontrolloni këndet e saj."
+  ],
+  [
+   "Këndet e një faqeje",
+   "«Këndet» tregon foton me katër këndet e fletës. Tërhiqni një kënd te këndi i fletës: një zmadhues tregon vendin nën gishtin tuaj tri herë më të madh. Tërhiqni mesin e një brinje për të zhvendosur gjithë brinjën. Këndi i zgjedhur lëviz me tastet e shigjetave (me Shift, dhjetë herë më shpejt). «Gjej fletën» e kërkon sërish fletën, «E gjithë figura» e merr foton siç është (një pamje ekrani, një skanim). «Zbato» e bën faqen nga e para; «Anulo» e lë siç ishte."
+  ],
+  [
+   "Pamja e faqeve",
+   "Me ngjyra e bën letrën të bardhë dhe heq hijet dhe tonin e dritës, ndërsa vulat, nënshkrimet me ngjyra dhe fotot i ruajnë ngjyrat e tyre. Gri jep nuanca gri: e mirë për laps dhe shtypje të zbehtë. Bardhezi jep tekst të zi të qartë mbi një faqe të bardhë dhe skedarët më të vegjël; fotot në faqe paraqiten me pika të imta, si në gazetë. Si u fotografua vetëm e drejton faqen. Mënyra e zgjedhur te cilësimet vlen për të gjitha faqet; një faqe mund të ketë mënyrën e vet, të zgjedhur në dritaren e saj. Madhësia e letrës: me «Sipas formës së fletës», një fletë afër A4, A5, Letter ose Legal merr saktësisht atë formë (dhe PDF-ja atë madhësi faqeje); «Siç u mat» e ruan formën e faturave dhe kartëvizitave siç është."
+  ],
+  [
+   "Ruajtja",
+   "PDF i vendos të gjitha faqet në një skedar të vetëm. JPEG dhe PNG japin një figurë për faqe; disa faqe ruhen në një arkiv të vetëm ZIP. «Madhësia maksimale e skedarit» («Madhësia maksimale e çdo figure» për JPEG dhe PNG) e fut skedarin brenda kufirit të një sajti ose të një emaili: së pari ulet cilësia e figurave, dhe madhësia e faqeve vetëm nëse duhet. Këtu 1 MB është 1 000 000 bajte, kështu që skedari hyn sido që ta numërojë sajti. Nëse nuk mund të bëhet aq i vogël, njoftoheni: ndihmon bardhezi ose më pak faqe. Emrin e skedarit e zgjidhni ju. «Hape në një aplikacion tjetër» ia kalon skedarin, për shembull, redaktuesit të PDF-ve për ta nënshkruar ose për t’i shtuar tekst."
+  ],
+  [
+   "Puna juaj dhe privatësia",
+   "Zhbëj dhe Ribëj (Ctrl+Z, Ctrl+Y) kalojnë nëpër çdo ndryshim: faqe të shtuara, të fshira, të zhvendosura dhe të rrotulluara, këndet dhe mënyrat e tyre. Ndërsa punoni, faqet ruhen në këtë shfletues: pasi ta mbyllni skedën, «Rikthe» në ekranin fillestar (ose «Rikthe punën e paruajtur» në dritaren «Importo») i rikthen. Shfletuesi pyet një herë nëse ky sajt mund ta përdorë kamerën. Gjithçka bëhet në pajisjen tuaj: asnjë foto dhe asnjë faqe nuk del prej saj."
+  ]
+ ]
+}

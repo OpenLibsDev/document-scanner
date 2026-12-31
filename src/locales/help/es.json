@@ -1,0 +1,32 @@
+{
+ "sections": [
+  [
+   "Para empezar",
+   "Pulsa «Iniciar la cámara» y sostén el móvil sobre una hoja de papel, o pulsa «Abrir fotos o un PDF» para añadir fotos de documentos que ya tengas (varias a la vez) o las páginas de un PDF. También puedes soltar archivos en el escáner o pegar una imagen con Ctrl+V. Cada foto se convierte en una página: la hoja se encuentra, se endereza y se limpia sola. Teclas: Espacio hace una foto mientras la cámara está encendida, Esc detiene la cámara, Ctrl+O abre fotos."
+  ],
+  [
+   "Hacer fotos con la cámara",
+   "La hoja encontrada se marca con un contorno sobre la imagen de la cámara. Con el botón «A» activado, la foto se hace sola en cuanto la hoja se queda quieta durante un segundo: el contorno se llena de verde y oyes un clic. Luego pon la página siguiente: se fotografía en cuanto se queda quieta. Desactiva «A» para hacer cada foto con el botón redondo. La imagen pequeña de abajo muestra la última página y cuántas hay; tócala cuando termines. Para conseguir las mejores páginas: buena luz sin la sombra dura del móvil, toda la hoja en la imagen, el móvil recto sobre ella y un fondo más oscuro que el papel. El botón de la linterna aparece si la cámara tiene una."
+  ],
+  [
+   "Las páginas",
+   "Las páginas aparecen en orden. Toca una página para verla en grande. Arrastra una página por su asa a otro lugar (con el ratón se puede arrastrar la propia página). Debajo de cada página: girarla, sus esquinas, eliminarla. En la ventana de una página: la anterior y la siguiente, girar a la izquierda o a la derecha, su propio modo, moverla antes o después, eliminarla. Teclas allí: ← y → pasan de página, R gira, Supr elimina, C abre las esquinas. En la lista, la página con el foco se mueve con Alt+← y Alt+→, y Supr la elimina. Una marca amarilla en una página significa que no se encontró ninguna hoja en la foto y que la imagen entera es la página: revisa sus esquinas."
+  ],
+  [
+   "Las esquinas de una página",
+   "«Esquinas» muestra la foto con las cuatro esquinas de la hoja. Arrastra una esquina a la esquina de la hoja: una lupa muestra el lugar bajo tu dedo tres veces más grande. Arrastra el centro de un borde para mover todo el borde. La esquina con el foco se mueve con las flechas (con Mayús, diez veces más rápido). «Buscar la hoja» vuelve a buscar la hoja, «La imagen entera» toma la foto tal cual (una captura de pantalla, un escaneo). «Aplicar» rehace la página; «Cancelar» la deja como estaba."
+  ],
+  [
+   "El aspecto de las páginas",
+   "Color deja el papel blanco y quita las sombras y el tono de la luz, mientras que los sellos, las firmas en color y las fotos conservan sus colores. Gris da tonos de gris: bueno para lápiz e impresión tenue. Blanco y negro da un texto negro nítido sobre una página blanca y los archivos más pequeños; las fotos de la página se reproducen con puntos finos, como en un periódico. Como se fotografió solo endereza la página. El modo elegido en los ajustes vale para todas las páginas; una página puede tener el suyo, elegido en su ventana. Tamaño del papel: con «Según la forma de la hoja», una hoja cercana a A4, A5, Letter o Legal toma exactamente esa forma (y el PDF ese tamaño de página); «Tal como se midió» conserva la forma de tiques y tarjetas tal cual."
+  ],
+  [
+   "Guardar",
+   "PDF pone todas las páginas en un solo archivo. JPEG y PNG dan una imagen por página; varias páginas se guardan en un solo archivo ZIP. «Tamaño máximo del archivo» («Tamaño máximo de cada imagen» para JPEG y PNG) ajusta el archivo al límite de un sitio o de un correo: primero baja la calidad de las imágenes, y el tamaño de las páginas solo si hace falta. Aquí 1 MB son 1.000.000 bytes, así que el archivo cabe cuente como cuente el sitio. Si no se puede dejar tan pequeño, se te avisa: el blanco y negro o menos páginas ayudan. El nombre del archivo lo eliges tú. «Abrir en otra aplicación» pasa el archivo, por ejemplo al editor de PDF para firmarlo o añadirle texto."
+  ],
+  [
+   "Tu trabajo y la privacidad",
+   "Deshacer y Rehacer (Ctrl+Z, Ctrl+Y) recorren cada cambio: páginas añadidas, eliminadas, movidas y giradas, sus esquinas y sus modos. Mientras trabajas, las páginas se guardan en este navegador: después de cerrar la página, «Restaurar» en la pantalla de inicio (o «Restaurar el trabajo no guardado» en la ventana «Importar») las recupera. El navegador pregunta una vez si este sitio puede usar la cámara. Todo se hace en tu dispositivo: ninguna foto ni ninguna página sale de él."
+  ]
+ ]
+}

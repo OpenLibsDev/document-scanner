@@ -1,0 +1,32 @@
+{
+ "sections": [
+  [
+   "Pour commencer",
+   "Appuyez sur « Démarrer la caméra » et tenez le téléphone au-dessus d’une feuille de papier, ou appuyez sur « Ouvrir des photos ou un PDF » pour ajouter des photos de documents que vous avez déjà (plusieurs à la fois) ou les pages d’un PDF. Vous pouvez aussi déposer des fichiers sur le scanner ou coller une image avec Ctrl+V. Chaque photo devient une page : la feuille y est trouvée, redressée et nettoyée toute seule. Touches : Espace prend une photo tant que la caméra est allumée, Échap arrête la caméra, Ctrl+O ouvre des photos."
+  ],
+  [
+   "Prendre des photos avec la caméra",
+   "La feuille trouvée est entourée sur l’image de la caméra. Quand le bouton « A » est activé, la photo est prise toute seule dès que la feuille reste immobile environ une seconde : le contour se remplit de vert et vous entendez un déclic. Posez ensuite la page suivante : elle est prise dès qu’elle ne bouge plus. Désactivez « A » pour prendre chaque photo avec le bouton rond. La petite image en bas montre la dernière page et leur nombre ; touchez-la quand vous avez fini. Pour de belles pages : une bonne lumière sans ombre dure du téléphone, toute la feuille dans l’image, le téléphone bien à plat au-dessus, et un fond plus sombre que le papier. Le bouton de la lampe torche s’affiche quand la caméra en a une."
+  ],
+  [
+   "Les pages",
+   "Les pages sont rangées dans l’ordre. Touchez une page pour la voir en grand. Faites glisser une page par sa poignée vers une autre place (avec une souris, la page elle-même peut être glissée). Sous chaque page : la tourner, ses coins, la supprimer. Dans la fenêtre d’une page : la page précédente et la suivante, tourner à gauche ou à droite, son propre mode, la déplacer avant ou après, la supprimer. Touches : ← et → passent d’une page à l’autre, R tourne, Suppr supprime, C ouvre les coins. Dans la liste, une page qui a le focus se déplace avec Alt+← et Alt+→, et Suppr la supprime. Une marque jaune sur une page signifie qu’aucune feuille n’a été trouvée sur la photo et que l’image entière est la page : vérifiez ses coins."
+  ],
+  [
+   "Les coins d’une page",
+   "« Coins » montre la photo avec les quatre coins de la feuille. Faites glisser un coin sur le coin de la feuille : une loupe montre l’endroit sous votre doigt trois fois plus grand. Faites glisser le milieu d’un bord pour déplacer tout le bord. Un coin qui a le focus se déplace avec les flèches (avec Maj, dix fois plus vite). « Trouver la feuille » cherche à nouveau la feuille, « L’image entière » prend la photo telle quelle (une capture d’écran, un scan). « Appliquer » refait la page ; « Annuler » la laisse comme elle était."
+  ],
+  [
+   "L’aspect des pages",
+   "Couleur rend le papier blanc et retire les ombres et la teinte de la lumière, tandis que les tampons, les signatures en couleur et les photos gardent leurs couleurs. Gris donne des nuances de gris : bien pour le crayon et l’impression pâle. Noir et blanc donne un texte noir net sur une page blanche et les plus petits fichiers ; les photos de la page sont rendues par de fins points, comme dans un journal. Comme photographié ne fait que redresser la page. Le mode choisi dans les réglages vaut pour toutes les pages ; une page peut avoir le sien, choisi dans sa fenêtre. Format du papier : avec « D’après la forme de la feuille », une feuille proche de l’A4, de l’A5, du Letter ou du Legal prend exactement cette forme (et le PDF cette taille de page) ; « Tel que mesuré » garde la forme des tickets et des cartes telle quelle."
+  ],
+  [
+   "Enregistrer",
+   "PDF met toutes les pages dans un seul fichier. JPEG et PNG donnent une image par page ; plusieurs pages sont enregistrées dans une seule archive ZIP. « Taille du fichier au plus » (« Chaque image au plus » pour JPEG et PNG) fait tenir le fichier dans la limite d’un site ou d’un e-mail : la qualité des images baisse d’abord, et la taille des pages seulement s’il le faut. Ici, 1 Mo vaut 1 000 000 octets : le fichier tient, quelle que soit la façon de compter du site. S’il ne peut pas être aussi petit, vous en êtes averti : le noir et blanc ou moins de pages aident. Le nom du fichier est à vous. « Ouvrir dans une autre application » transmet le fichier, par exemple à l’éditeur PDF pour le signer ou y ajouter du texte."
+  ],
+  [
+   "Votre travail et la confidentialité",
+   "Annuler et Rétablir (Ctrl+Z, Ctrl+Y) parcourent chaque changement : pages ajoutées, supprimées, déplacées, tournées, leurs coins et leurs modes. Les pages sont gardées dans ce navigateur pendant que vous travaillez : après la fermeture de la page, « Restaurer » sur l’écran d’accueil (ou « Restaurer le travail non enregistré » dans la fenêtre « Importer ») les ramène. Le navigateur demande une fois si ce site peut utiliser la caméra. Tout se fait sur votre appareil : aucune photo et aucune page n’en sort."
+  ]
+ ]
+}

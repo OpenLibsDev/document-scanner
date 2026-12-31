@@ -1,0 +1,22 @@
+{
+ "h1": "Dokumentenscanner",
+ "lead": "Scannen Sie Dokumente mit der Handykamera oder aus Fotos: Das Blatt wird von selbst gefunden und begradigt, das Papier wird weiß, der Text klar, die Schatten verschwinden. Viele Seiten kommen in ein PDF oder in JPEG- bzw. PNG-Bilder, innerhalb der Dateigröße, die eine Website verlangt. Kostenlos, im Browser, nichts wird hochgeladen.",
+ "faq": [
+  [
+   "Wie scanne ich ein Dokument mit dem Handy?",
+   "Öffnen Sie diese Seite auf dem Handy, drücken Sie „Kamera starten“ und halten Sie das Handy über das Blatt. Das Blatt wird umrandet, und sobald es einen Moment stillliegt, wird das Bild von selbst aufgenommen. Legen Sie die nächste Seite hin, und auch sie wird aufgenommen. Drücken Sie dann „PDF speichern“."
+  ],
+  [
+   "Wie mache ich ein gescanntes PDF kleiner als 1 MB oder 2 MB?",
+   "Wählen Sie vor dem Speichern die Größe unter „Dateigröße höchstens“. Die Qualität der Bilder und bei Bedarf die Größe der Seiten sinken nur so weit, wie es nötig ist. Schwarzweiße Seiten ergeben die kleinsten Dateien."
+  ],
+  [
+   "Was, wenn die Ränder des Blattes falsch erkannt wurden?",
+   "Tippen Sie auf die Seite, dann auf „Ecken“, und ziehen Sie die Ecken auf die Ecken des Blattes: Unter dem Finger erscheint eine Lupe. „Blatt finden“ sucht es erneut, und „Das ganze Bild“ behält das Foto, wie es ist."
+  ],
+  [
+   "Werden meine Dokumente irgendwo hochgeladen?",
+   "Nein. Alles geschieht auf Ihrem Gerät. Die Seiten werden nur in diesem Browser aufbewahrt, damit Sie sie nach dem Schließen der Seite zurückholen können, und die Datei wird nur dort gespeichert, wo Sie es wählen."
+  ]
+ ]
+}

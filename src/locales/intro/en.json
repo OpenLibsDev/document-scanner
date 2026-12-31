@@ -1,0 +1,22 @@
+{
+ "h1": "Document scanner",
+ "lead": "Scan documents with your phone’s camera or from photos: the sheet is found and straightened by itself, the paper made white and the text crisp, the shadows taken away. Many pages go into one PDF, or into JPEG or PNG pictures, within the file size a site asks for. Free, in the browser, nothing is uploaded.",
+ "faq": [
+  [
+   "How do I scan a document with my phone?",
+   "Open this page on the phone, press “Start the camera” and hold the phone over the sheet. The sheet is outlined, and once it holds still for a moment the picture is taken by itself. Lay the next page down and it is taken too. Then press “Save PDF”."
+  ],
+  [
+   "How do I make a scanned PDF smaller than 1 MB or 2 MB?",
+   "Choose the size under “File size at most” before saving. The quality of the pictures, and if needed the size of the pages, go down only as far as needed to fit. Black and white pages give the smallest files."
+  ],
+  [
+   "What if the edges of the sheet were found wrong?",
+   "Tap the page, then “Corners”, and drag the corners to the corners of the sheet: a magnifier shows under your finger. “Find the sheet” looks for it again, and “The whole picture” keeps the photo as it is."
+  ],
+  [
+   "Are my documents uploaded anywhere?",
+   "No. Everything is done on your device. The pages are kept only in this browser, so that you can bring them back after closing the page, and the file is saved only where you choose."
+  ]
+ ]
+}

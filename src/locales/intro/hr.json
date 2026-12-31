@@ -1,0 +1,22 @@
+{
+ "h1": "Skener dokumenata",
+ "lead": "Skenirajte dokumente kamerom telefona ili iz fotografija: list se sam pronalazi i ispravlja, papir postaje bijel, a tekst oštar, bez sjena. Mnogo stranica u jednom PDF-u ili u JPEG ili PNG slikama, unutar veličine datoteke koju traži web-mjesto. Besplatno, u pregledniku, ništa se ne šalje.",
+ "faq": [
+  [
+   "Kako skenirati dokument telefonom?",
+   "Otvorite ovu stranicu na telefonu, pritisnite „Uključi kameru” i držite telefon iznad lista. List se obrubi i, čim na trenutak miruje, snimka se radi sama. Stavite sljedeću stranicu i i ona se snimi. Zatim pritisnite „Spremi PDF”."
+  ],
+  [
+   "Kako skenirani PDF učiniti manjim od 1 MB ili 2 MB?",
+   "Prije spremanja odaberite veličinu u polju „Najveća veličina datoteke”. Kvaliteta slika i, ako je potrebno, veličina stranica smanjuju se samo koliko treba da datoteka stane. Crno-bijele stranice daju najmanje datoteke."
+  ],
+  [
+   "Što ako su rubovi lista krivo pronađeni?",
+   "Dodirnite stranicu, zatim „Kutovi”, i povucite kutove na kutove lista: ispod prsta pojavljuje se povećalo. „Pronađi list” traži ga ponovno, a „Cijela slika” ostavlja fotografiju kakva jest."
+  ],
+  [
+   "Šalju li se moji dokumenti negdje?",
+   "Ne. Sve se radi na vašem uređaju. Stranice se čuvaju samo u ovom pregledniku kako biste ih mogli vratiti nakon zatvaranja kartice, a datoteka se sprema samo ondje gdje odaberete."
+  ]
+ ]
+}

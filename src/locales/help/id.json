@@ -1,0 +1,32 @@
+{
+ "sections": [
+  [
+   "Memulai",
+   "Tekan “Nyalakan kamera” dan pegang ponsel di atas selembar kertas, atau tekan “Buka foto atau PDF” untuk menambahkan foto dokumen yang sudah Anda miliki (beberapa sekaligus) atau halaman dari PDF. Anda juga bisa melepas file ke pemindai atau menempelkan gambar dengan Ctrl+V. Setiap foto menjadi satu halaman: kertas ditemukan, diluruskan, dan dibersihkan secara otomatis. Tombol: Spasi mengambil foto saat kamera menyala, Esc mematikan kamera, Ctrl+O membuka foto."
+  ],
+  [
+   "Memotret dengan kamera",
+   "Kertas yang ditemukan diberi garis tepi pada gambar kamera. Saat tombol “A” aktif, foto diambil otomatis begitu kertas diam sekitar satu detik: garis tepi terisi hijau dan terdengar bunyi klik. Lalu letakkan halaman berikutnya: halaman itu dipotret begitu diam. Matikan “A” untuk mengambil setiap foto dengan tombol bulat. Gambar kecil di bawah menunjukkan halaman terakhir dan jumlah halaman; ketuk gambar itu setelah selesai. Untuk halaman terbaik: cahaya yang baik tanpa bayangan tajam ponsel, seluruh kertas masuk gambar, ponsel lurus di atasnya, dan latar yang lebih gelap daripada kertas. Tombol senter muncul jika kamera memilikinya."
+  ],
+  [
+   "Halaman",
+   "Halaman tersusun berurutan. Ketuk halaman untuk melihatnya besar. Seret halaman pada pegangannya ke tempat lain (dengan mouse, halamannya sendiri bisa diseret). Di bawah setiap halaman: putar, sudut, hapus. Di jendela halaman: sebelumnya dan berikutnya, putar ke kiri atau ke kanan, mode sendiri, pindahkan ke depan atau ke belakang, hapus. Tombol di sana: ← dan → berpindah halaman, R memutar, Delete menghapus, C membuka sudut. Di daftar, halaman yang sedang fokus dipindahkan dengan Alt+← dan Alt+→, dan Delete menghapusnya. Tanda kuning pada halaman berarti kertas tidak ditemukan di foto dan seluruh gambar menjadi halaman: periksa sudut-sudutnya."
+  ],
+  [
+   "Sudut halaman",
+   "“Sudut” menampilkan foto dengan empat sudut kertas. Seret satu sudut ke sudut kertas: kaca pembesar menunjukkan tempat di bawah jari Anda tiga kali lebih besar. Seret bagian tengah tepi untuk memindahkan seluruh tepi. Sudut yang sedang fokus digeser dengan tombol panah (dengan Shift, sepuluh kali lebih cepat). “Cari kertas” mencari kertas lagi, “Seluruh gambar” memakai foto apa adanya (tangkapan layar, hasil pindai). “Terapkan” membuat ulang halaman; “Batal” membiarkannya seperti semula."
+  ],
+  [
+   "Tampilan halaman",
+   "Warna membuat kertas putih dan menghilangkan bayangan serta rona cahaya, sementara stempel, tanda tangan berwarna, dan foto tetap berwarna. Abu-abu memberi nuansa abu-abu: cocok untuk pensil dan cetakan pudar. Hitam putih memberi teks hitam tajam di halaman putih dan file terkecil; foto di halaman ditampilkan dengan titik-titik halus, seperti di koran. Seperti difoto hanya meluruskan halaman. Mode yang dipilih di pengaturan berlaku untuk semua halaman; satu halaman bisa punya mode sendiri, dipilih di jendelanya. Ukuran kertas: dengan “Menurut bentuk kertas”, kertas yang mendekati A4, A5, Letter, atau Legal mendapat tepat bentuk itu (dan PDF ukuran halaman itu); “Sesuai ukuran asli” mempertahankan bentuk struk dan kartu apa adanya."
+  ],
+  [
+   "Menyimpan",
+   "PDF menaruh semua halaman dalam satu file. JPEG dan PNG memberi satu gambar per halaman; beberapa halaman disimpan dalam satu arsip ZIP. “Ukuran file maksimum” (“Ukuran maksimum tiap gambar” untuk JPEG dan PNG) membuat file muat dalam batas sebuah situs atau email: pertama kualitas gambar diturunkan, dan ukuran halaman hanya jika perlu. Di sini 1 MB adalah 1.000.000 byte, jadi file tetap muat bagaimanapun situs menghitungnya. Jika file tidak bisa sekecil itu, Anda akan diberi tahu: hitam putih atau lebih sedikit halaman membantu. Nama file Anda pilih sendiri. “Buka di aplikasi lain” meneruskan file, misalnya ke editor PDF untuk ditandatangani atau ditambahi teks."
+  ],
+  [
+   "Pekerjaan Anda dan privasi",
+   "Urungkan dan Ulangi (Ctrl+Z, Ctrl+Y) menelusuri setiap perubahan: halaman yang ditambahkan, dihapus, dipindahkan, dan diputar, beserta sudut dan modenya. Selama Anda bekerja, halaman disimpan di peramban ini: setelah tab ditutup, “Pulihkan” di layar awal (atau “Pulihkan pekerjaan yang belum disimpan” di jendela “Impor”) mengembalikannya. Peramban bertanya sekali apakah situs ini boleh memakai kamera. Semuanya dikerjakan di perangkat Anda: tidak ada foto maupun halaman yang keluar darinya."
+  ]
+ ]
+}

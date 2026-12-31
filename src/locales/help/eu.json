@@ -1,0 +1,32 @@
+{
+ "sections": [
+  [
+   "Nola hasi",
+   "Sakatu «Piztu kamera» eta eutsi telefonoari paper-orri baten gainean, edo sakatu «Ireki argazkiak edo PDF bat» dagoeneko dituzun dokumentuen argazkiak (batzuk batera) edo PDF baten orrialdeak gehitzeko. Fitxategiak eskanerrera jaregin ditzakezu, edo irudi bat itsatsi Ctrl+V sakatuta. Argazki bakoitza orrialde bihurtzen da: orria berez aurkitu, zuzendu eta garbitzen da. Teklak: zuriuneak argazkia ateratzen du kamera piztuta dagoen bitartean, Esc teklak kamera gelditzen du, Ctrl+O konbinazioak argazkiak irekitzen ditu."
+  ],
+  [
+   "Argazkiak kamerarekin",
+   "Aurkitutako orria inguru batekin markatzen da kameraren irudian. «A» botoia aktibatuta dagoenean, argazkia berez ateratzen da orria segundo batez geldi geratu bezain laster: ingurua berdez betetzen da eta klik bat entzuten da. Ondoren, jarri hurrengo orrialdea: geldi geratu bezain laster ateratzen da. Desaktibatu «A» argazki bakoitza botoi biribilarekin ateratzeko. Beheko irudi txikiak azken orrialdea eta zenbat dauden erakusten ditu; ukitu amaitzean. Orrialde onenak lortzeko: argi ona telefonoaren itzal gogorrik gabe, orri osoa irudian, telefonoa haren gainean zuzen eta papera baino ilunagoa den hondoa. Linternaren botoia kamerak linterna badu agertzen da."
+  ],
+  [
+   "Orrialdeak",
+   "Orrialdeak ordenan daude. Ukitu orrialde bat handian ikusteko. Arrastatu orrialde bat heldulekutik beste leku batera (saguarekin orrialdea bera arrasta daiteke). Orrialde bakoitzaren azpian: biratu, izkinak, ezabatu. Orrialde baten leihoan: aurrekoa eta hurrengoa, biratu ezkerrera edo eskuinera, bere modua, eraman aurrerago edo atzerago, ezabatu. Han teklak: ← eta → orrialdez aldatzeko, R biratzeko, Delete ezabatzeko, C izkinak irekitzeko. Zerrendan, fokua duen orrialdea Alt+← eta Alt+→ teklekin mugitzen da, eta Delete teklak ezabatzen du. Orrialde batean marka horia badago, argazkian ez dela orririk aurkitu esan nahi du, eta irudi osoa dela orrialdea: egiaztatu haren izkinak."
+  ],
+  [
+   "Orrialde baten izkinak",
+   "«Izkinak» aukerak argazkia orriaren lau izkinekin erakusten du. Arrastatu izkina bat orriaren izkinara: lupak hatzaren azpiko lekua hiru aldiz handiago erakusten du. Arrastatu ertz baten erdia ertz osoa mugitzeko. Fokua duen izkina gezi-teklekin mugitzen da (Shift teklarekin, hamar aldiz azkarrago). «Bilatu orria» aukerak orria berriro bilatzen du, eta «Irudi osoa» aukerak argazkia dagoen bezala hartzen du (pantaila-argazki bat, eskaneatutako irudi bat). «Aplikatu» sakatuta, orrialdea berriro egiten da; «Utzi» sakatuta, zegoen bezala geratzen da."
+  ],
+  [
+   "Orrialdeen itxura",
+   "Koloretan moduak papera zuri bihurtzen du eta itzalak eta argiaren tonua kentzen ditu; zigiluek, koloretako sinadurek eta argazkiek, berriz, beren koloreak gordetzen dituzte. Grisa moduak gris tonuak ematen ditu: arkatzerako eta inprimaketa ahulerako ona. Zuri-beltza moduak testu beltz garbia ematen du orrialde zuri batean, eta fitxategi txikienak; orrialdeko argazkiak puntu finekin agertzen dira, egunkari batean bezala. Argazkian bezala moduak orrialdea zuzendu besterik ez du egiten. Ezarpenetan aukeratutako modua orrialde guztietarako da; orrialde batek berea izan dezake, bere leihoan aukeratuta. Paperaren tamaina: «Orriaren formaren arabera» aukerarekin, A4, A5, Letter edo Legal tamainatik hurbil dagoen orriak forma hori hartzen du zehazki (eta PDFak orrialde-tamaina hori); «Neurtu den bezala» aukerak tiketen eta txartelen forma dagoen bezala gordetzen du."
+  ],
+  [
+   "Gordetzea",
+   "PDFak orrialde guztiak fitxategi bakar batean jartzen ditu. JPEGek eta PNGek irudi bat ematen dute orrialde bakoitzeko; orrialde batzuk ZIP artxibo bakar batean gordetzen dira. «Fitxategiaren gehieneko tamaina» aukerak (JPEG eta PNGrako, «Irudi bakoitzaren gehieneko tamaina») fitxategia webgune baten edo posta elektroniko baten mugan sartzen du: lehenik irudien kalitatea jaisten da, eta orrialdeen tamaina behar izanez gero bakarrik. Hemen 1 MB 1.000.000 byte dira; beraz, fitxategia sartu egiten da, webguneak nolanahi zenbatuta ere. Hain txiki egin ezin bada, jakinarazi egiten zaizu: zuri-beltzak edo orrialde gutxiagok laguntzen dute. Fitxategiaren izena zuk aukeratzen duzu. «Ireki beste aplikazio batean» aukerak fitxategia pasatzen du, adibidez PDF editorera, sinatzeko edo testua gehitzeko."
+  ],
+  [
+   "Zure lana eta pribatutasuna",
+   "Desegin eta Berregin (Ctrl+Z, Ctrl+Y) aldaketa guztietatik igarotzen dira: gehitutako, ezabatutako, mugitutako eta biratutako orrialdeak, haien izkinak eta moduak. Lan egiten duzun bitartean, orrialdeak nabigatzaile honetan gordetzen dira: fitxa itxi ondoren, hasierako pantailako «Leheneratu» botoiak (edo «Inportatu» leihoko «Leheneratu gorde gabeko lana» botoiak) itzultzen ditu. Nabigatzaileak behin galdetzen du gune honek kamera erabil dezakeen. Dena zure gailuan egiten da: ez argazkirik ez orrialderik ez da handik ateratzen."
+  ]
+ ]
+}

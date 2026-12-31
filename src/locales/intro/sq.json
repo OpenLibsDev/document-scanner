@@ -1,0 +1,22 @@
+{
+ "h1": "Skaner dokumentesh",
+ "lead": "Skanoni dokumente me kamerën e telefonit ose nga foto: fleta gjendet dhe drejtohet vetë, letra bëhet e bardhë dhe teksti i qartë, pa hije. Shumë faqe në një PDF të vetëm, ose në figura JPEG ose PNG, brenda madhësisë së skedarit që kërkon një sajt. Falas, në shfletues, pa ngarkuar asgjë.",
+ "faq": [
+  [
+   "Si ta skanoj një dokument me telefon?",
+   "Hapeni këtë faqe në telefon, shtypni «Ndiz kamerën» dhe mbajeni telefonin mbi fletë. Fleta shënohet me një kornizë dhe, sapo të qëndrojë pa lëvizur për një çast, fotoja bëhet vetë. Vendosni faqen tjetër dhe fotografohet edhe ajo. Pastaj shtypni «Ruaj PDF»."
+  ],
+  [
+   "Si ta bëj një PDF të skanuar më të vogël se 1 MB ose 2 MB?",
+   "Para ruajtjes, zgjidhni madhësinë te «Madhësia maksimale e skedarit». Cilësia e figurave dhe, nëse duhet, madhësia e faqeve ulen vetëm aq sa duhet që skedari të hyjë. Faqet bardhezi japin skedarët më të vegjël."
+  ],
+  [
+   "Po sikur skajet e fletës të jenë gjetur gabim?",
+   "Prekni faqen, pastaj «Këndet», dhe tërhiqni këndet te këndet e fletës: nën gisht shfaqet një zmadhues. «Gjej fletën» e kërkon sërish, ndërsa «E gjithë figura» e lë foton siç është."
+  ],
+  [
+   "A ngarkohen diku dokumentet e mia?",
+   "Jo. Gjithçka bëhet në pajisjen tuaj. Faqet ruhen vetëm në këtë shfletues, që t’i rimerrni pasi ta mbyllni skedën, dhe skedari ruhet vetëm aty ku zgjidhni ju."
+  ]
+ ]
+}

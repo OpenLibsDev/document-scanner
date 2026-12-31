@@ -1,0 +1,22 @@
+{
+ "h1": "Escáner de documentos",
+ "lead": "Escanea documentos con la cámara del móvil o desde fotos: la hoja se encuentra y se endereza sola, el papel queda blanco y el texto nítido, sin sombras. Muchas páginas en un solo PDF, o en imágenes JPEG o PNG, dentro del tamaño de archivo que pide un sitio. Gratis, en el navegador, sin subir nada.",
+ "faq": [
+  [
+   "¿Cómo escaneo un documento con el móvil?",
+   "Abre esta página en el móvil, pulsa «Iniciar la cámara» y sostén el móvil sobre la hoja. La hoja se marca con un contorno y, en cuanto se queda quieta un momento, la foto se hace sola. Pon la página siguiente y también se fotografía. Después pulsa «Guardar PDF»."
+  ],
+  [
+   "¿Cómo hago que un PDF escaneado pese menos de 1 MB o 2 MB?",
+   "Antes de guardar, elige el tamaño en «Tamaño máximo del archivo». La calidad de las imágenes y, si hace falta, el tamaño de las páginas bajan solo lo necesario para que quepa. Las páginas en blanco y negro dan los archivos más pequeños."
+  ],
+  [
+   "¿Y si los bordes de la hoja se encontraron mal?",
+   "Toca la página, luego «Esquinas», y arrastra las esquinas a las esquinas de la hoja: bajo tu dedo aparece una lupa. «Buscar la hoja» la vuelve a buscar, y «La imagen entera» deja la foto tal cual."
+  ],
+  [
+   "¿Se suben mis documentos a algún sitio?",
+   "No. Todo se hace en tu dispositivo. Las páginas se guardan solo en este navegador, para que puedas recuperarlas después de cerrar la página, y el archivo se guarda solo donde tú elijas."
+  ]
+ ]
+}

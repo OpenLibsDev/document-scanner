@@ -1,0 +1,22 @@
+{
+ "h1": "Skaner dokumentów",
+ "lead": "Skanuj dokumenty aparatem telefonu albo ze zdjęć: kartka sama zostaje znaleziona i wyprostowana, papier staje się biały, a tekst wyraźny, bez cieni. Wiele stron w jednym pliku PDF albo w obrazach JPEG lub PNG, w rozmiarze pliku, jakiego wymaga witryna. Za darmo, w przeglądarce, nic nie jest wysyłane.",
+ "faq": [
+  [
+   "Jak zeskanować dokument telefonem?",
+   "Otwórz tę stronę w telefonie, naciśnij „Włącz aparat” i trzymaj telefon nad kartką. Kartka zostanie obrysowana, a gdy na chwilę znieruchomieje, zdjęcie zrobi się samo. Połóż następną stronę: ona też zostanie sfotografowana. Potem naciśnij „Zapisz PDF”."
+  ],
+  [
+   "Jak zmniejszyć zeskanowany PDF poniżej 1 MB lub 2 MB?",
+   "Przed zapisaniem wybierz rozmiar w polu „Maksymalny rozmiar pliku”. Jakość obrazów, a w razie potrzeby rozmiar stron, obniżą się tylko tyle, ile trzeba, żeby plik się zmieścił. Strony czarno-białe dają najmniejsze pliki."
+  ],
+  [
+   "A jeśli krawędzie kartki znaleziono źle?",
+   "Dotknij strony, potem „Narożniki”, i przeciągnij narożniki do narożników kartki: pod palcem pojawi się lupa. „Znajdź kartkę” szuka jej od nowa, a „Cały obraz” zostawia zdjęcie bez zmian."
+  ],
+  [
+   "Czy moje dokumenty są gdzieś wysyłane?",
+   "Nie. Wszystko dzieje się na twoim urządzeniu. Strony są zachowywane tylko w tej przeglądarce, aby dało się je odzyskać po zamknięciu karty, a plik zapisuje się tylko tam, gdzie wybierzesz."
+  ]
+ ]
+}

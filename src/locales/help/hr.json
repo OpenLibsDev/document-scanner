@@ -1,0 +1,32 @@
+{
+ "sections": [
+  [
+   "Početak",
+   "Pritisnite „Uključi kameru” i držite telefon iznad lista papira ili pritisnite „Otvori fotografije ili PDF” da biste dodali fotografije dokumenata koje već imate (i više odjednom) ili stranice PDF-a. Datoteke možete i ispustiti na skener ili zalijepiti sliku tipkama Ctrl+V. Svaka fotografija postaje stranica: list se sam pronalazi, ispravlja i čisti. Tipke: razmaknica snima dok je kamera uključena, Esc isključuje kameru, Ctrl+O otvara fotografije."
+  ],
+  [
+   "Snimanje kamerom",
+   "Pronađeni list obrubljen je na slici kamere. Kad je tipka „A” uključena, snimka se radi sama čim list oko sekunde miruje: obrub se ispuni zelenom bojom i čuje se klik. Zatim stavite sljedeću stranicu: snima se čim se umiri. Isključite „A” da biste svaku snimku napravili okruglom tipkom. Mala slika dolje prikazuje zadnju stranicu i koliko ih ima; dodirnite je kad završite. Za najbolje stranice: dobro svjetlo bez oštre sjene telefona, cijeli list u kadru, telefon ravno iznad njega i pozadina tamnija od papira. Tipka svjetiljke pojavljuje se ako je kamera ima."
+  ],
+  [
+   "Stranice",
+   "Stranice su poredane redom. Dodirnite stranicu da je vidite uvećanu. Povucite stranicu za ručku na drugo mjesto (mišem se može povući i sama stranica). Ispod svake stranice: zakretanje, kutovi, brisanje. U prozoru stranice: prethodna i sljedeća, zakretanje ulijevo ili udesno, njezin način, premještanje ranije ili kasnije, brisanje. Tipke ondje: ← i → listaju stranice, R zakreće, Delete briše, C otvara kutove. Na popisu se stranica s fokusom premješta tipkama Alt+← i Alt+→, a Delete je briše. Žuta oznaka na stranici znači da na fotografiji nije pronađen list i da je stranica cijela slika: provjerite njezine kutove."
+  ],
+  [
+   "Kutovi stranice",
+   "„Kutovi” prikazuju fotografiju s četiri kuta lista. Povucite kut na kut lista: povećalo prikazuje mjesto ispod prsta tri puta uvećano. Povucite sredinu ruba da biste pomaknuli cijeli rub. Kut s fokusom pomiče se strelicama (uz Shift deset puta brže). „Pronađi list” ponovno traži list, „Cijela slika” uzima fotografiju kakva jest (snimku zaslona, sken). „Primijeni” ponovno izrađuje stranicu; „Odustani” je ostavlja kakva je bila."
+  ],
+  [
+   "Izgled stranica",
+   "U boji čini papir bijelim i uklanja sjene i nijansu svjetla, dok pečati, potpisi u boji i fotografije zadržavaju svoje boje. Sivo daje nijanse sive: dobro za olovku i blijed ispis. Crno-bijelo daje oštar crni tekst na bijeloj stranici i najmanje datoteke; fotografije na stranici prikazane su sitnim točkicama, kao u novinama. Kako je snimljeno samo ispravlja stranicu. Način odabran u postavkama vrijedi za sve stranice; stranica može imati svoj, odabran u njezinu prozoru. Veličina papira: uz „Prema obliku lista” list blizak formatu A4, A5, Letter ili Legal dobiva točno taj oblik (a PDF tu veličinu stranice); „Kako je izmjereno” zadržava oblik računa i posjetnica kakav jest."
+  ],
+  [
+   "Spremanje",
+   "PDF sprema sve stranice u jednu datoteku. JPEG i PNG daju jednu sliku po stranici; više stranica sprema se u jednu ZIP arhivu. „Najveća veličina datoteke” („Najveća veličina svake slike” za JPEG i PNG) smješta datoteku u ograničenje web-mjesta ili e-pošte: najprije se smanjuje kvaliteta slika, a veličina stranica samo ako je potrebno. Ovdje je 1 MB 1.000.000 bajtova, pa datoteka stane kako god web-mjesto brojilo. Ako ne može biti toliko mala, dobit ćete obavijest: pomaže crno-bijeli način ili manje stranica. Naziv datoteke birate sami. „Otvori u drugoj aplikaciji” prosljeđuje datoteku, primjerice u uređivač PDF-a da je potpišete ili dodate tekst."
+  ],
+  [
+   "Vaš rad i privatnost",
+   "Poništi i Ponovi (Ctrl+Z, Ctrl+Y) prolaze kroz svaku promjenu: dodane, izbrisane, premještene i zakrenute stranice, njihove kutove i načine. Dok radite, stranice se čuvaju u ovom pregledniku: nakon zatvaranja kartice vraća ih „Vrati” na početnom zaslonu (ili „Vrati nespremljeni rad” u prozoru „Uvoz”). Preglednik jednom pita smije li ovo web-mjesto koristiti kameru. Sve se radi na vašem uređaju: nijedna fotografija ni stranica ne napušta ga."
+  ]
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "sections": [
+  [
+   "Fyrstu skrefin",
+   "Ýttu á „Ræsa myndavél“ og haltu símanum yfir pappírsblaði, eða ýttu á „Opna myndir eða PDF“ til að bæta við myndum af skjölum sem þú átt nú þegar (fleiri en einni í einu) eða síðum úr PDF-skrá. Þú getur líka sleppt skrám á skannann eða límt mynd með Ctrl+V. Hver mynd verður að síðu: blaðið finnst, réttist og hreinsast sjálfkrafa. Lyklar: bilslá tekur mynd meðan kveikt er á myndavélinni, Esc stöðvar myndavélina, Ctrl+O opnar myndir."
+  ],
+  [
+   "Myndataka með myndavélinni",
+   "Blaðið sem finnst er rammað inn á mynd myndavélarinnar. Þegar kveikt er á „A“-hnappinum er myndin tekin sjálfkrafa um leið og blaðið hefur verið kyrrt í um eina sekúndu: ramminn fyllist grænu og smellur heyrist. Settu svo næstu síðu: hún er mynduð um leið og hún er kyrr. Slökktu á „A“ til að taka hverja mynd með hringlaga hnappinum. Litla myndin neðst sýnir síðustu síðuna og hve margar síðurnar eru; ýttu á hana þegar verkinu er lokið. Bestu síðurnar fást í góðri birtu án harðs skugga af símanum, með allt blaðið á myndinni, símann beint yfir því og bakgrunn sem er dekkri en pappírinn. Hnappur vasaljóssins birtist ef myndavélin hefur slíkt."
+  ],
+  [
+   "Síðurnar",
+   "Síðurnar eru í röð. Ýttu á síðu til að sjá hana stóra. Dragðu síðu í handfanginu á annan stað (með mús má draga sjálfa síðuna). Undir hverri síðu: snúningur, horn, eyðing. Í glugga síðu: fyrri og næsta, snúa til vinstri eða hægri, eigin hamur, færa framar eða aftar, eyða. Lyklar þar: ← og → fletta, R snýr, Delete eyðir, C opnar hornin. Í listanum er síðan sem hefur fókus færð með Alt+← og Alt+→, og Delete eyðir henni. Gult merki á síðu þýðir að ekkert blað fannst á myndinni og að öll myndin er síðan: athugaðu hornin á henni."
+  ],
+  [
+   "Horn síðu",
+   "„Horn“ sýnir myndina með fjórum hornum blaðsins. Dragðu horn að horni blaðsins: stækkunargler sýnir staðinn undir fingrinum þrefalt stærri. Dragðu miðju jaðars til að færa allan jaðarinn. Hornið sem hefur fókus færist með örvalyklunum (með Shift tíu sinnum hraðar). „Finna blaðið“ leitar aftur að blaðinu, „Öll myndin“ tekur myndina eins og hún er (skjámynd, skönnun). „Nota“ býr síðuna til upp á nýtt; „Hætta við“ skilur hana eftir eins og hún var."
+  ],
+  [
+   "Útlit síðnanna",
+   "Litur gerir pappírinn hvítan og fjarlægir skugga og litblæ birtunnar, en stimplar, litaðar undirskriftir og ljósmyndir halda litum sínum. Grátóna gefur gráa tóna: gott fyrir blýant og dauft prent. Svarthvítt gefur skarpan svartan texta á hvítri síðu og minnstu skrárnar; ljósmyndir á síðunni eru sýndar með fínum punktum, eins og í dagblaði. Eins og myndað réttir síðuna aðeins af. Hamurinn sem valinn er í stillingunum gildir fyrir allar síður; síða getur haft sinn eigin, valinn í glugga hennar. Pappírsstærð: með „Eftir lögun blaðsins“ fær blað nálægt A4, A5, Letter eða Legal nákvæmlega þá lögun (og PDF-skráin þá síðustærð); „Eins og mælt“ heldur lögun kvittana og korta óbreyttri."
+  ],
+  [
+   "Vistun",
+   "PDF setur allar síður í eina skrá. JPEG og PNG gefa eina mynd á síðu; margar síður eru vistaðar í eina ZIP-skrá. „Hámarksstærð skrár“ („Hámarksstærð hverrar myndar“ fyrir JPEG og PNG) kemur skránni innan marka vefsvæðis eða tölvupósts: fyrst lækka myndgæðin og stærð síðnanna aðeins ef þarf. Hér er 1 MB 1.000.000 bæti, svo skráin kemst fyrir hvernig sem vefsvæðið telur. Ef ekki er hægt að gera hana svo litla færðu að vita af því: svarthvítt eða færri síður hjálpa. Þú velur skráarheitið. „Opna í öðru forriti“ sendir skrána áfram, til dæmis í PDF-ritilinn til að undirrita hana eða bæta við texta."
+  ],
+  [
+   "Vinnan þín og friðhelgi",
+   "Afturkalla og Endurtaka (Ctrl+Z, Ctrl+Y) ná yfir hverja breytingu: nýjar, eyddar, færðar og snúnar síður, horn þeirra og hami. Meðan þú vinnur eru síðurnar geymdar í þessum vafra: eftir að flipanum er lokað skilar „Endurheimta“ á upphafsskjánum (eða „Endurheimta óvistaða vinnu“ í glugganum „Flytja inn“) þeim aftur. Vafrinn spyr einu sinni hvort þessi vefur megi nota myndavélina. Allt gerist í tækinu þínu: engin mynd og engin síða fer úr því."
+  ]
+ ]
+}

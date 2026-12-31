@@ -1,0 +1,22 @@
+{
+ "h1": "Skjalaskanni",
+ "lead": "Skannaðu skjöl með myndavél símans eða úr myndum: blaðið finnst og réttist sjálfkrafa, pappírinn verður hvítur og textinn skarpur, án skugga. Margar síður í einni PDF-skrá, eða í JPEG- eða PNG-myndum, innan þeirrar skráarstærðar sem vefsvæði biður um. Ókeypis, í vafranum, engu hlaðið upp.",
+ "faq": [
+  [
+   "Hvernig skanna ég skjal með símanum?",
+   "Opnaðu þessa síðu í símanum, ýttu á „Ræsa myndavél“ og haltu símanum yfir blaðinu. Blaðið er rammað inn og um leið og það er kyrrt í smástund er myndin tekin sjálfkrafa. Settu næstu síðu og hún er líka mynduð. Ýttu svo á „Vista PDF“."
+  ],
+  [
+   "Hvernig geri ég skannaða PDF-skrá minni en 1 MB eða 2 MB?",
+   "Áður en þú vistar skaltu velja stærðina í „Hámarksstærð skrár“. Myndgæðin og, ef þarf, stærð síðnanna lækka aðeins eins mikið og þarf til að skráin komist fyrir. Svarthvítar síður gefa minnstu skrárnar."
+  ],
+  [
+   "Hvað ef brúnir blaðsins fundust rangt?",
+   "Ýttu á síðuna, síðan á „Horn“, og dragðu hornin að hornum blaðsins: stækkunargler birtist undir fingrinum. „Finna blaðið“ leitar aftur að því og „Öll myndin“ lætur myndina vera eins og hún er."
+  ],
+  [
+   "Er skjölunum mínum hlaðið upp eitthvert?",
+   "Nei. Allt gerist í tækinu þínu. Síðurnar eru aðeins geymdar í þessum vafra, svo hægt sé að fá þær aftur eftir að flipanum er lokað, og skráin er aðeins vistuð þar sem þú velur."
+  ]
+ ]
+}

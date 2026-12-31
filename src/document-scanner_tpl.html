@@ -1,0 +1,296 @@
+<!--
+  document-scanner_tpl.html — the template of the document scanner: its blocks in App-Kit's frame
+  (app-kit/app-kit_tpl.html: the title bar, toolbar, heading, the "Settings" and "Result" cards, the windows).
+  document-scanner_ui.js puts it into the page; on the site the server renders the same markup (_inc/tpl.php).
+  Texts: data-i18n keys of locales/<lang>.json. A block of the same name in the page (document-scanner.html) replaces the block here.
+  Every setting is a field with data-key="<state key>" (document-scanner_ui.js: norm()).
+-->
+
+<template data-block="result-title"><i class="bi bi-file-earmark-text" aria-hidden="true"></i><span data-i18n="cardScan">Scan</span></template>
+
+<!-- a new scan: the pages away (undo brings them back) -->
+<template data-block="result-actions">
+  <button type="button" class="btn btn-sm btn-outline-secondary d-none d-inline-flex align-items-center gap-1" id="dsNewBtn" data-i18n-title="btnNewTitle" title="Remove all pages and start a new scan"><i class="bi bi-file-earmark-plus" aria-hidden="true"></i><span data-i18n="btnNew">New scan</span></button>
+</template>
+
+<!-- the camera, the pages, the file -->
+<template data-block="result">
+  <div class="ds-stage" id="dsStage" data-view="start">
+    <!-- nothing yet: how to scan -->
+    <div class="ds-start" id="dsStart">
+      <i class="bi bi-file-earmark-text ds-start-icon" aria-hidden="true"></i>
+      <p class="ds-start-text" data-i18n="startText">Point the camera at a sheet of paper, or open photos of documents. The sheet is found, straightened and made clean by itself.</p>
+      <div class="ds-start-btns">
+        <button type="button" class="btn btn-primary" data-act="camera"><i class="bi bi-camera me-1" aria-hidden="true"></i><span data-i18n="btnCamera">Start the camera</span></button>
+        <button type="button" class="btn btn-outline-primary" data-act="open"><i class="bi bi-images me-1" aria-hidden="true"></i><span data-i18n="btnOpen">Open photos or a PDF</span></button>
+        <button type="button" class="btn btn-outline-secondary" data-act="paste"><i class="bi bi-clipboard me-1" aria-hidden="true"></i><span data-i18n="btnPaste">Paste</span></button>
+      </div>
+      <p class="ds-hint small text-secondary mb-0" data-i18n="dropHint">You can also drop photos here, or paste a picture with Ctrl+V.</p>
+      <p class="ds-hint small text-secondary mb-0 mt-1"><i class="bi bi-shield-check me-1" aria-hidden="true"></i><span data-i18n="privacy">Everything is done on this device: no photo is uploaded.</span></p>
+      <!-- the pages of a visit before, kept in this browser -->
+      <div class="alert alert-info ds-restore d-none mb-0" id="dsRestoreHint" role="status">
+        <i class="bi bi-clock-history" aria-hidden="true"></i>
+        <span class="ds-restore-text" id="dsRestoreText"></span>
+        <button type="button" class="btn btn-sm btn-primary" id="dsRestoreBtn"><span data-i18n="btnRestore">Restore</span></button>
+      </div>
+    </div>
+
+    <!-- the camera: the picture, the sheet outlined over it, the buttons -->
+    <div class="ds-cam d-none" id="dsCam">
+      <div class="ds-cam-view" id="dsCamView">
+        <video id="dsVideo" class="ds-video" playsinline muted autoplay></video>
+        <canvas id="dsCamMarks" class="ds-marks" aria-hidden="true"></canvas>
+        <div class="ds-flash" id="dsFlash" aria-hidden="true"></div>
+        <div class="ds-cam-top">
+          <span class="ds-pill" id="dsCamState" role="status" aria-live="polite"><span class="ds-dot"></span><span id="dsCamStateText" data-i18n="camStarting">Starting the camera…</span></span>
+        </div>
+        <button type="button" class="btn ds-round ds-round-sm ds-cam-switch d-none" id="dsSwitchBtn" data-i18n-title="btnSwitch" data-i18n-label="btnSwitch" title="Another camera" aria-label="Another camera"><i class="bi bi-arrow-repeat" aria-hidden="true"></i></button>
+      </div>
+      <div class="ds-cam-bar">
+        <button type="button" class="ds-shot" id="dsCamThumb" data-i18n-title="btnDone" title="Done: show the pages" disabled>
+          <img id="dsCamThumbImg" alt="" hidden>
+          <span class="spinner-border spinner-border-sm d-none" id="dsCamThumbBusy" aria-hidden="true"></span>
+          <span class="ds-shot-n" id="dsCamCount">0</span>
+          <span class="visually-hidden" data-i18n="btnDone">Done: show the pages</span>
+        </button>
+        <button type="button" class="btn ds-round d-none" id="dsTorchBtn" aria-pressed="false" data-i18n-title="btnTorch" data-i18n-label="btnTorch" title="Flashlight" aria-label="Flashlight"><i class="bi bi-lightning-charge" aria-hidden="true"></i></button>
+        <button type="button" class="ds-shutter" id="dsShutterBtn" data-i18n-title="btnShoot" data-i18n-label="btnShoot" title="Take the picture (Space)" aria-label="Take the picture (Space)"><span></span></button>
+        <button type="button" class="btn ds-round ds-auto" id="dsAutoBtn" aria-pressed="true" data-i18n-title="btnAuto" title="Take the picture by itself when the sheet holds still"><span class="ds-auto-a" aria-hidden="true">A</span><span class="visually-hidden" data-i18n="btnAuto">Take the picture by itself when the sheet holds still</span></button>
+        <button type="button" class="btn ds-round" id="dsStopBtn" data-i18n-title="btnStopCamera" data-i18n-label="btnStopCamera" title="Stop the camera" aria-label="Stop the camera"><i class="bi bi-x-lg" aria-hidden="true"></i></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- the same three ways, once there are pages -->
+  <div class="ds-tools d-none" id="dsTools">
+    <button type="button" class="btn btn-sm btn-primary" data-act="camera"><i class="bi bi-camera me-1" aria-hidden="true"></i><span data-i18n="btnCameraShort">Camera</span></button>
+    <button type="button" class="btn btn-sm btn-outline-primary" data-act="open"><i class="bi bi-images me-1" aria-hidden="true"></i><span data-i18n="btnOpenShort">Photos or PDF</span></button>
+    <button type="button" class="btn btn-sm btn-outline-secondary" data-act="paste"><i class="bi bi-clipboard me-1" aria-hidden="true"></i><span data-i18n="btnPaste">Paste</span></button>
+  </div>
+  <div class="ds-busy d-none" id="dsBusy" role="status"><span class="spinner-border spinner-border-sm" aria-hidden="true"></span><span id="dsBusyText" data-i18n="reading">Reading…</span></div>
+  <div id="dsStatus" class="ds-status small" role="status" aria-live="polite"></div>
+
+  <!-- the pages, in their order -->
+  <section class="ol-part ds-pages-part" id="dsPagesPart" aria-labelledby="dsPagesTitle">
+    <div class="d-flex flex-wrap align-items-center gap-2 mb-2">
+      <h3 class="ol-part-title mb-0" id="dsPagesTitle" data-i18n="pagesTitle">Pages</h3>
+      <span class="badge rounded-pill text-bg-secondary" id="dsPageCount">0</span>
+      <span class="small text-secondary ds-pages-hint d-none" id="dsPagesHint" data-i18n="pagesHint">Tap a page to see it large. Drag it by its handle to change the order.</span>
+    </div>
+    <p class="small text-secondary mb-0" id="dsPagesEmpty" data-i18n="pagesEmpty">The pages you scan show here, in order. Several pages go into one PDF.</p>
+    <ol class="ds-pages" id="dsPages" aria-labelledby="dsPagesTitle"></ol>
+  </section>
+
+  <!-- the file -->
+  <section class="ol-part ds-save d-none" id="dsSavePart" aria-labelledby="dsSaveTitle">
+    <h3 class="ol-part-title mb-2" id="dsSaveTitle" data-i18n="saveTitle">Save</h3>
+    <div class="ds-save-grid">
+      <div class="ds-save-field">
+        <span class="form-label small mb-1 d-block" id="dsFormatLbl" data-i18n="lblFormat">Format</span>
+        <div class="btn-group btn-group-sm ds-formats" role="radiogroup" aria-labelledby="dsFormatLbl">
+          <input type="radio" class="btn-check" name="dsFormat" id="dsFmtPdf" value="pdf" data-key="format" autocomplete="off" checked>
+          <label class="btn btn-outline-primary" for="dsFmtPdf" data-i18n-title="fmtPdfTitle" title="All pages in one PDF file">PDF</label>
+          <input type="radio" class="btn-check" name="dsFormat" id="dsFmtJpeg" value="jpeg" data-key="format" autocomplete="off">
+          <label class="btn btn-outline-primary" for="dsFmtJpeg" data-i18n-title="fmtJpegTitle" title="A JPEG picture of each page (several in one ZIP)">JPEG</label>
+          <input type="radio" class="btn-check" name="dsFormat" id="dsFmtPng" value="png" data-key="format" autocomplete="off">
+          <label class="btn btn-outline-primary" for="dsFmtPng" data-i18n-title="fmtPngTitle" title="A PNG picture of each page (several in one ZIP)">PNG</label>
+        </div>
+      </div>
+      <div class="ds-save-field">
+        <label class="form-label small mb-1" for="dsMax" id="dsMaxLbl" data-i18n="lblMaxPdf">File size at most</label>
+        <!-- {sizes}: the sizes to choose from (document-scanner_ui.js fills them in the page's language) -->
+        <select id="dsMax" class="form-select form-select-sm"><option value="0" data-i18n="maxAny">Any size</option><option>{sizes}</option><option value="own" data-i18n="maxOwn">Your own…</option></select>
+        <div class="input-group input-group-sm mt-1 d-none" id="dsMaxOwnBox">
+          <input type="number" class="form-control" id="dsMaxOwn" min="1" step="any" inputmode="decimal" data-i18n-label="maxOwnLabel" aria-label="Your own size">
+          <select class="form-select ds-unit" id="dsMaxUnit" data-i18n-label="maxUnit" aria-label="Unit"><option value="1000" data-i18n="unitKB">KB</option><option value="1000000" data-i18n="unitMB">MB</option></select>
+        </div>
+      </div>
+      <div class="ds-save-field ds-save-name">
+        <label class="form-label small mb-1" for="dsName" data-i18n="lblName">File name</label>
+        <input type="text" class="form-control form-control-sm" id="dsName" data-key="name" maxlength="120" autocomplete="off" spellcheck="false">
+      </div>
+    </div>
+    <div class="ds-save-btns">
+      <button type="button" class="btn btn-primary" id="dsSaveBtn"><i class="bi bi-download me-1" aria-hidden="true"></i><span id="dsSaveLabel" data-i18n="btnSavePdf">Save PDF</span></button>
+      <button type="button" class="btn btn-outline-primary" id="dsShareBtn"><i class="bi bi-box-arrow-up-right ds-flip me-1" aria-hidden="true"></i><span data-i18n="btnShare">Open in another app</span></button>
+    </div>
+    <div class="progress ds-progress d-none" id="dsSaveProgress" role="progressbar" data-i18n-label="saving" aria-label="Saving" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div class="progress-bar" id="dsSaveBar"></div></div>
+    <div class="ds-save-result small" id="dsSaveResult" role="status" aria-live="polite"></div>
+  </section>
+</template>
+
+<!-- a page in the list (document-scanner_ui.js fills the parts) -->
+<template data-block="page-card">
+  <li class="ds-page">
+    <button type="button" class="ds-page-open" data-f="open">
+      <img data-f="img" alt="" decoding="async" draggable="false">
+      <span class="ds-page-busy" data-f="busy"><span class="spinner-border spinner-border-sm" aria-hidden="true"></span></span>
+      <span class="ds-page-n" data-f="n">1</span>
+      <span class="ds-page-mode" data-f="modeBox"><i class="bi" data-f="mode" aria-hidden="true"></i></span>
+      <span class="ds-page-whole d-none" data-f="whole" data-i18n-title="wholeTitle" title="No sheet was found: the whole picture is the page. Check its corners."><i class="bi bi-exclamation-triangle-fill" aria-hidden="true"></i></span>
+    </button>
+    <div class="ds-page-bar">
+      <button type="button" class="ds-page-btn ds-grip" data-f="grip" data-i18n-title="btnDrag" data-i18n-label="btnDrag" title="Drag to move" aria-label="Drag to move"><i class="bi bi-grip-vertical" aria-hidden="true"></i></button>
+      <button type="button" class="ds-page-btn" data-f="rotate" data-i18n-title="btnRotateRight" data-i18n-label="btnRotateRight" title="Turn right" aria-label="Turn right"><i class="bi bi-arrow-clockwise" aria-hidden="true"></i></button>
+      <button type="button" class="ds-page-btn" data-f="corners" data-i18n-title="btnCorners" data-i18n-label="btnCorners" title="Corners" aria-label="Corners"><i class="bi bi-bounding-box-circles" aria-hidden="true"></i></button>
+      <button type="button" class="ds-page-btn ds-page-del" data-f="del" data-i18n-title="btnDelete" data-i18n-label="btnDelete" title="Delete" aria-label="Delete"><i class="bi bi-trash3" aria-hidden="true"></i></button>
+    </div>
+  </li>
+</template>
+
+<template data-block="settings">
+  <details class="ol-sec" open>
+    <summary><i class="bi bi-magic" aria-hidden="true"></i><span data-i18n="secLook">How the pages look</span></summary>
+    <div class="ol-sec-body">
+      <div class="ds-modes" role="radiogroup" data-i18n-label="lblMode" aria-label="Mode">
+        <input type="radio" class="btn-check" name="dsMode" id="dsModeColor" value="color" data-key="mode" autocomplete="off" checked>
+        <label class="ds-mode" for="dsModeColor"><i class="bi bi-palette" aria-hidden="true"></i><span class="ds-mode-text"><span class="ds-mode-name" data-i18n="modeColor">Color</span><span class="ds-mode-desc" data-i18n="modeColorDesc">The paper white, the colors kept: forms with stamps, photos</span></span></label>
+        <input type="radio" class="btn-check" name="dsMode" id="dsModeGray" value="gray" data-key="mode" autocomplete="off">
+        <label class="ds-mode" for="dsModeGray"><i class="bi bi-circle-half" aria-hidden="true"></i><span class="ds-mode-text"><span class="ds-mode-name" data-i18n="modeGray">Gray</span><span class="ds-mode-desc" data-i18n="modeGrayDesc">Shades of gray: pencil, faint print</span></span></label>
+        <input type="radio" class="btn-check" name="dsMode" id="dsModeBw" value="bw" data-key="mode" autocomplete="off">
+        <label class="ds-mode" for="dsModeBw"><i class="bi bi-file-earmark-text" aria-hidden="true"></i><span class="ds-mode-text"><span class="ds-mode-name" data-i18n="modeBw">Black and white</span><span class="ds-mode-desc" data-i18n="modeBwDesc">Crisp black text on white: the smallest files</span></span></label>
+        <input type="radio" class="btn-check" name="dsMode" id="dsModeOriginal" value="original" data-key="mode" autocomplete="off">
+        <label class="ds-mode" for="dsModeOriginal"><i class="bi bi-image" aria-hidden="true"></i><span class="ds-mode-text"><span class="ds-mode-name" data-i18n="modeOriginal">As photographed</span><span class="ds-mode-desc" data-i18n="modeOriginalDesc">Only straightened, the colors as they are</span></span></label>
+      </div>
+      <div class="form-text" data-i18n="modeHint">For all pages. A page can have its own: open it and choose there.</div>
+      <button type="button" class="btn btn-link btn-sm p-0 mt-1 text-start d-none" id="dsModeAll"><i class="bi bi-files me-1" aria-hidden="true"></i><span data-i18n="btnModeAll">Use it for every page, also those with their own</span></button>
+      <label class="form-label small mb-1 mt-3" for="dsPaper" data-i18n="lblPaper">Paper size</label>
+      <select id="dsPaper" data-key="paper" class="form-select form-select-sm">
+        <option value="auto" data-i18n="paperAuto">By the sheet's shape (A4, Letter…)</option>
+        <option value="a4">A4</option>
+        <option value="a5">A5</option>
+        <option value="letter">Letter</option>
+        <option value="legal">Legal</option>
+        <option value="none" data-i18n="paperNone">As measured (receipts, cards)</option>
+      </select>
+      <div class="form-text" data-i18n="paperHint">The page gets the true shape of the sheet; a sheet close to a paper size gets exactly its shape, and the PDF its size.</div>
+    </div>
+  </details>
+  <details class="ol-sec" open>
+    <summary><i class="bi bi-camera" aria-hidden="true"></i><span data-i18n="secCamera">Camera</span></summary>
+    <div class="ol-sec-body">
+      <label class="form-label small mb-1" for="dsCamSel" data-i18n="lblCamera">Camera</label>
+      <!-- {cameras}: the cameras of the device (their names show once the camera is allowed) -->
+      <select id="dsCamSel" class="form-select form-select-sm"><option value="" data-i18n="camAuto">The back camera</option><option>{cameras}</option></select>
+      <div class="form-check form-switch mt-3">
+        <input class="form-check-input" type="checkbox" role="switch" id="dsAuto" data-key="auto">
+        <label class="form-check-label small" for="dsAuto" data-i18n="lblAuto">Take the picture by itself when the sheet holds still</label>
+      </div>
+      <div class="form-check form-switch mt-1">
+        <input class="form-check-input" type="checkbox" role="switch" id="dsSound" data-key="sound">
+        <label class="form-check-label small" for="dsSound" data-i18n="lblSound">A shutter sound</label>
+      </div>
+    </div>
+  </details>
+  <details class="ol-sec" open>
+    <summary><i class="bi bi-file-earmark-arrow-down" aria-hidden="true"></i><span data-i18n="secFile">File</span></summary>
+    <div class="ol-sec-body">
+      <label class="form-label small mb-1 d-flex justify-content-between gap-2" for="dsQuality"><span data-i18n="lblQuality">Picture quality</span><output class="text-secondary" id="dsQualityOut" for="dsQuality">85 %</output></label>
+      <input type="range" class="form-range" id="dsQuality" data-key="quality" min="40" max="100" step="5">
+      <div class="form-text" data-i18n="qualityHint">Of color and gray pages (JPEG). Lower: a smaller file. With a size limit the quality goes down by itself only as far as needed.</div>
+    </div>
+  </details>
+</template>
+
+<!-- the Export window: the pages as a file -->
+<template data-block="export-body">
+  <p class="text-secondary small" id="dsExportDesc" data-i18n="exportDesc">Save the pages as one PDF, or as pictures.</p>
+  <p class="small d-none" id="dsExportNone" data-i18n="exportNone">There are no pages yet: scan or open some first.</p>
+  <div class="d-grid gap-2 mb-2">
+    <button type="button" class="btn btn-primary" id="dsExpPdf" data-bs-dismiss="modal"><i class="bi bi-filetype-pdf me-1" aria-hidden="true"></i><span data-i18n="btnExpPdf">PDF: all pages in one file</span></button>
+    <button type="button" class="btn btn-outline-primary" id="dsExpJpeg" data-bs-dismiss="modal"><i class="bi bi-filetype-jpg me-1" aria-hidden="true"></i><span data-i18n="btnExpJpeg">JPEG pictures</span></button>
+    <button type="button" class="btn btn-outline-primary" id="dsExpPng" data-bs-dismiss="modal"><i class="bi bi-filetype-png me-1" aria-hidden="true"></i><span data-i18n="btnExpPng">PNG pictures</span></button>
+  </div>
+  <p class="form-text mb-3" id="dsExportLimit"></p>
+  <div class="d-grid">
+    <button type="button" class="btn btn-outline-secondary" id="dsExpShare" data-bs-dismiss="modal"><i class="bi bi-box-arrow-up-right ds-flip me-1" aria-hidden="true"></i><span data-i18n="btnShare">Open in another app</span></button>
+  </div>
+</template>
+
+<!-- the Import window: photos and PDFs, the work of a visit before -->
+<template data-block="import-body">
+  <p class="text-secondary small" data-i18n="importDesc">Add photos of documents, or the pages of a PDF.</p>
+  <div class="d-grid mb-3">
+    <button type="button" class="btn btn-primary" data-act="open" data-bs-dismiss="modal"><i class="bi bi-images me-1" aria-hidden="true"></i><span data-i18n="btnOpen">Open photos or a PDF</span></button>
+  </div>
+  <button id="restoreWork" type="button" class="btn btn-outline-primary w-100 d-inline-flex align-items-center justify-content-center gap-1" data-bs-dismiss="modal" disabled><i class="bi bi-arrow-counterclockwise" aria-hidden="true"></i><span data-i18n="restoreWork">Restore unsaved work</span></button>
+  <div id="restoreWorkInfo" class="form-text text-center"></div>
+</template>
+
+<!-- the file field (other apps pass a picture or a PDF here too), the window of a page -->
+<template data-block="modals-extra">
+  <input type="file" id="fileInput" class="d-none" accept="image/*,.heic,.heif,.avif,.webp,.pdf,application/pdf" multiple data-i18n-label="btnOpen" aria-label="Open photos or a PDF">
+
+  <div class="modal fade" id="dsPageModal" tabindex="-1" aria-labelledby="dsPageTitle" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-fullscreen-lg-down modal-dialog-centered">
+      <div class="modal-content ds-pm">
+        <div class="modal-header ds-pm-head">
+          <h2 class="modal-title fs-6 text-truncate" id="dsPageTitle">Page 1</h2>
+          <div class="btn-group btn-group-sm ds-pm-views" role="group" data-i18n-label="lblView" aria-label="View">
+            <button type="button" class="btn btn-outline-secondary active" id="dsViewPageBtn" aria-pressed="true"><i class="bi bi-file-earmark-text me-1" aria-hidden="true"></i><span data-i18n="viewPage">Page</span></button>
+            <button type="button" class="btn btn-outline-secondary" id="dsViewCornersBtn" aria-pressed="false"><i class="bi bi-bounding-box-circles me-1" aria-hidden="true"></i><span data-i18n="viewCorners">Corners</span></button>
+          </div>
+          <button type="button" class="btn-close ms-2" data-bs-dismiss="modal" data-i18n-label="close" aria-label="Close"></button>
+        </div>
+        <div class="modal-body ds-pm-body">
+          <!-- the clean page -->
+          <div class="ds-pm-page" id="dsPmPage">
+            <img id="dsPmImg" alt="">
+            <div class="ds-pm-busy d-none" id="dsPmBusy"><span class="spinner-border" aria-hidden="true"></span></div>
+          </div>
+          <!-- the photo with the sheet's corners: moved by a finger or the mouse, a magnifier over the finger -->
+          <div class="ds-pm-corners d-none" id="dsPmCorners">
+            <div class="ds-crop" id="dsCrop">
+              <img id="dsCropImg" alt="" draggable="false">
+              <svg class="ds-crop-svg" id="dsCropSvg" aria-hidden="true">
+                <path class="ds-crop-shade" id="dsCropShade" fill-rule="evenodd"></path>
+                <polygon class="ds-crop-edge" id="dsCropEdge"></polygon>
+                <g id="dsCropMids"></g>
+                <g id="dsCropDots"></g>
+              </svg>
+              <canvas class="ds-loupe d-none" id="dsLoupe" aria-hidden="true"></canvas>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer ds-pm-foot">
+          <!-- the page -->
+          <div class="ds-pm-tools" id="dsPmTools">
+            <div class="btn-group btn-group-sm">
+              <button type="button" class="btn btn-outline-secondary" id="dsPrevBtn" data-i18n-title="btnPrev" data-i18n-label="btnPrev" title="The page before" aria-label="The page before"><i class="bi bi-chevron-left ds-flip" aria-hidden="true"></i></button>
+              <button type="button" class="btn btn-outline-secondary" id="dsNextBtn" data-i18n-title="btnNext" data-i18n-label="btnNext" title="The next page" aria-label="The next page"><i class="bi bi-chevron-right ds-flip" aria-hidden="true"></i></button>
+            </div>
+            <div class="btn-group btn-group-sm">
+              <button type="button" class="btn btn-outline-secondary" id="dsRotLBtn" data-i18n-title="btnRotateLeft" data-i18n-label="btnRotateLeft" title="Turn left" aria-label="Turn left"><i class="bi bi-arrow-counterclockwise" aria-hidden="true"></i></button>
+              <button type="button" class="btn btn-outline-secondary" id="dsRotRBtn" data-i18n-title="btnRotateRight" data-i18n-label="btnRotateRight" title="Turn right" aria-label="Turn right"><i class="bi bi-arrow-clockwise" aria-hidden="true"></i></button>
+            </div>
+            <div class="btn-group btn-group-sm ds-pm-modes" role="radiogroup" data-i18n-label="lblPageMode" aria-label="This page">
+              <input type="radio" class="btn-check" name="dsPmMode" id="dsPmColor" value="color" autocomplete="off">
+              <label class="btn btn-outline-secondary" for="dsPmColor" data-i18n-title="modeColor" title="Color"><i class="bi bi-palette" aria-hidden="true"></i><span class="ds-pm-label" data-i18n="modeColor">Color</span></label>
+              <input type="radio" class="btn-check" name="dsPmMode" id="dsPmGray" value="gray" autocomplete="off">
+              <label class="btn btn-outline-secondary" for="dsPmGray" data-i18n-title="modeGray" title="Gray"><i class="bi bi-circle-half" aria-hidden="true"></i><span class="ds-pm-label" data-i18n="modeGray">Gray</span></label>
+              <input type="radio" class="btn-check" name="dsPmMode" id="dsPmBw" value="bw" autocomplete="off">
+              <label class="btn btn-outline-secondary" for="dsPmBw" data-i18n-title="modeBw" title="Black and white"><i class="bi bi-file-earmark-text" aria-hidden="true"></i><span class="ds-pm-label" data-i18n="modeBwShort">B&amp;W</span></label>
+              <input type="radio" class="btn-check" name="dsPmMode" id="dsPmOriginal" value="original" autocomplete="off">
+              <label class="btn btn-outline-secondary" for="dsPmOriginal" data-i18n-title="modeOriginal" title="As photographed"><i class="bi bi-image" aria-hidden="true"></i><span class="ds-pm-label" data-i18n="modeOriginalShort">Photo</span></label>
+            </div>
+            <div class="btn-group btn-group-sm">
+              <button type="button" class="btn btn-outline-secondary" id="dsMoveLBtn" data-i18n-title="btnMoveLeft" data-i18n-label="btnMoveLeft" title="Move it earlier" aria-label="Move it earlier"><i class="bi bi-arrow-bar-left ds-flip" aria-hidden="true"></i></button>
+              <button type="button" class="btn btn-outline-secondary" id="dsMoveRBtn" data-i18n-title="btnMoveRight" data-i18n-label="btnMoveRight" title="Move it later" aria-label="Move it later"><i class="bi bi-arrow-bar-right ds-flip" aria-hidden="true"></i></button>
+            </div>
+            <button type="button" class="btn btn-sm btn-outline-danger ms-auto" id="dsPmDelBtn"><i class="bi bi-trash3 me-1" aria-hidden="true"></i><span data-i18n="btnDelete">Delete</span></button>
+          </div>
+          <!-- the corners -->
+          <div class="ds-pm-tools d-none" id="dsCropTools">
+            <p class="ds-crop-hint small text-secondary mb-0" data-i18n="cornersHint">Drag the corners to the corners of the sheet. A magnifier shows under your finger.</p>
+            <button type="button" class="btn btn-sm btn-outline-secondary" id="dsFindBtn"><i class="bi bi-magic me-1" aria-hidden="true"></i><span data-i18n="btnFind">Find the sheet</span></button>
+            <button type="button" class="btn btn-sm btn-outline-secondary" id="dsWholeBtn"><i class="bi bi-arrows-fullscreen me-1" aria-hidden="true"></i><span data-i18n="btnWhole">The whole picture</span></button>
+            <span class="ms-auto d-flex gap-2">
+              <button type="button" class="btn btn-sm btn-outline-secondary" id="dsCropCancel"><span data-i18n="btnCancel">Cancel</span></button>
+              <button type="button" class="btn btn-sm btn-primary" id="dsCropApply"><i class="bi bi-check-lg me-1" aria-hidden="true"></i><span data-i18n="btnApply">Apply</span></button>
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</template>

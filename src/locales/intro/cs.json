@@ -1,0 +1,22 @@
+{
+ "h1": "Skener dokumentů",
+ "lead": "Skenujte dokumenty fotoaparátem telefonu nebo z fotek: list se sám najde a narovná, papír zbělá a text bude ostrý, bez stínů. Mnoho stránek v jednom PDF nebo v obrázcích JPEG či PNG, ve velikosti souboru, kterou web požaduje. Zdarma, v prohlížeči, nic se neodesílá.",
+ "faq": [
+  [
+   "Jak naskenuji dokument telefonem?",
+   "Otevřete tuto stránku v telefonu, stiskněte „Zapnout fotoaparát“ a držte telefon nad listem. List se obtáhne, a jakmile na okamžik zůstane v klidu, snímek se pořídí sám. Položte další stránku a vyfotí se také. Pak stiskněte „Uložit PDF“."
+  ],
+  [
+   "Jak zmenším naskenované PDF pod 1 MB nebo 2 MB?",
+   "Před uložením zvolte velikost v poli „Největší velikost souboru“. Kvalita obrázků a v případě potřeby i velikost stránek klesnou jen tolik, aby se soubor vešel. Nejmenší soubory dávají černobílé stránky."
+  ],
+  [
+   "Co když se okraje listu našly špatně?",
+   "Klepněte na stránku, pak na „Rohy“ a přetáhněte rohy na rohy listu: pod prstem se objeví lupa. „Najít list“ ho hledá znovu a „Celý obrázek“ ponechá fotku, jak je."
+  ],
+  [
+   "Odesílají se moje dokumenty někam?",
+   "Ne. Vše probíhá ve vašem zařízení. Stránky se ukládají jen v tomto prohlížeči, abyste je mohli získat zpět i po zavření karty, a soubor se uloží jen tam, kam zvolíte."
+  ]
+ ]
+}

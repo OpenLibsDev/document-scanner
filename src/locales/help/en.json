@@ -1,0 +1,32 @@
+{
+ "sections": [
+  [
+   "Getting started",
+   "Press “Start the camera” and hold the phone over a sheet of paper, or press “Open photos or a PDF” to add photos of documents you already have (several at once) or the pages of a PDF. You can also drop files on the scanner or paste a picture with Ctrl+V. Each photo becomes a page: the sheet is found in it, straightened and cleaned by itself. Keys: Space takes a picture while the camera is on, Esc stops the camera, Ctrl+O opens photos."
+  ],
+  [
+   "Taking pictures with the camera",
+   "The sheet found is outlined over the camera’s picture. When the “A” button is on, the picture is taken by itself once the sheet holds still for about a second: the outline fills with green, and you hear a click. Then lay the next page down: it is taken as soon as it holds still. Turn “A” off to take each picture with the round button. The small picture at the bottom shows the last page and how many there are; tap it when you are done. For the best pages: good light without a hard shadow of the phone, the whole sheet in the picture, the phone held level above it, and a background darker than the paper. The flashlight button shows when the camera has one."
+  ],
+  [
+   "The pages",
+   "The pages are listed in order. Tap a page to see it large. Drag a page by its handle to another place (with a mouse, the page itself can be dragged). Under each page: turn it, its corners, delete it. In the window of a page: the page before and the next one, turn it left or right, its own mode, move it earlier or later, delete it. Keys there: ← and → go through the pages, R turns, Delete deletes, C opens the corners. In the list, a page in focus is moved with Alt+← and Alt+→, and Delete deletes it. A yellow mark on a page means no sheet was found in the photo, so the whole picture is the page: check its corners."
+  ],
+  [
+   "The corners of a page",
+   "“Corners” shows the photo with the four corners of the sheet. Drag a corner to the corner of the sheet: a magnifier shows the place under your finger three times larger. Drag the middle of a side to move the whole side. A corner in focus moves with the arrow keys (with Shift ten times faster). “Find the sheet” looks for the sheet again, “The whole picture” takes the photo as it is (a screenshot, a scan). “Apply” makes the page anew; “Cancel” leaves it as it was."
+  ],
+  [
+   "How the pages look",
+   "Color makes the paper white and takes away shadows and the color of the light, while stamps, signatures in color and photos keep their colors. Gray gives shades of gray: good for pencil and faint print. Black and white gives crisp black text on a white page and the smallest files; photos on the page are printed with fine dots, as in a newspaper. As photographed only straightens the page. The mode chosen in the settings is for all pages; a page can have its own, chosen in its window. Paper size: by the sheet’s shape a sheet close to A4, A5, Letter or Legal gets exactly that shape (and the PDF that page size); “As measured” keeps the shape of receipts and cards as they are."
+  ],
+  [
+   "Saving",
+   "PDF puts all pages in one file. JPEG and PNG give a picture of each page; several pages are saved in one ZIP archive. “File size at most” (each picture at most, for JPEG and PNG) makes the file fit the limit of a site or an email: the quality of the pictures goes down first, and the size of the pages only if needed. Here 1 MB is 1,000,000 bytes, so the file fits whichever way a site counts. When it cannot be made that small, you are told: black and white or fewer pages help. The file name is yours to set. “Open in another app” passes the file on, for example to the PDF editor to sign it or add text."
+  ],
+  [
+   "Your work and privacy",
+   "Undo and Redo (Ctrl+Z, Ctrl+Y) step through every change: pages added, deleted, moved, turned, their corners and modes. The pages are kept in this browser while you work: after closing the page, “Restore” on the start screen (or “Restore unsaved work” in the Import window) brings them back. The browser asks once whether this site may use the camera. Everything is done on your device: no photo and no page leaves it."
+  ]
+ ]
+}

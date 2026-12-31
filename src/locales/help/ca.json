@@ -1,0 +1,32 @@
+{
+ "sections": [
+  [
+   "Per començar",
+   "Premeu «Engega la càmera» i sostingueu el mòbil damunt d’un full de paper, o premeu «Obre fotos o un PDF» per afegir fotos de documents que ja tingueu (diverses alhora) o les pàgines d’un PDF. També podeu deixar anar fitxers a l’escàner o enganxar una imatge amb Ctrl+V. Cada foto es converteix en una pàgina: el full es troba, s’adreça i es neteja sol. Tecles: Espai fa una foto mentre la càmera està engegada, Esc atura la càmera, Ctrl+O obre fotos."
+  ],
+  [
+   "Fer fotos amb la càmera",
+   "El full trobat es marca amb un contorn sobre la imatge de la càmera. Amb el botó «A» activat, la foto es fa sola tan bon punt el full queda quiet durant un segon: el contorn s’omple de verd i se sent un clic. Després poseu-hi la pàgina següent: es fotografia tan bon punt queda quieta. Desactiveu «A» per fer cada foto amb el botó rodó. La imatge petita de sota mostra l’última pàgina i quantes n’hi ha; toqueu-la quan acabeu. Per obtenir les millors pàgines: bona llum sense l’ombra forta del mòbil, tot el full a la imatge, el mòbil recte damunt seu i un fons més fosc que el paper. El botó de la llanterna apareix si la càmera en té."
+  ],
+  [
+   "Les pàgines",
+   "Les pàgines apareixen en ordre. Toqueu una pàgina per veure-la en gran. Arrossegueu una pàgina per la nansa a un altre lloc (amb el ratolí es pot arrossegar la mateixa pàgina). Sota cada pàgina: girar-la, les cantonades, suprimir-la. A la finestra d’una pàgina: l’anterior i la següent, girar a l’esquerra o a la dreta, el seu propi mode, moure-la abans o després, suprimir-la. Tecles allà: ← i → canvien de pàgina, R gira, Supr suprimeix, C obre les cantonades. A la llista, la pàgina amb el focus es mou amb Alt+← i Alt+→, i Supr la suprimeix. Una marca groga en una pàgina vol dir que no s’ha trobat cap full a la foto i que la imatge sencera és la pàgina: reviseu-ne les cantonades."
+  ],
+  [
+   "Les cantonades d’una pàgina",
+   "«Cantonades» mostra la foto amb les quatre cantonades del full. Arrossegueu una cantonada fins a la cantonada del full: una lupa mostra el lloc sota el dit tres vegades més gran. Arrossegueu el centre d’una vora per moure tota la vora. La cantonada amb el focus es mou amb les fletxes (amb Maj, deu vegades més de pressa). «Troba el full» torna a cercar el full, «La imatge sencera» pren la foto tal com és (una captura de pantalla, un escaneig). «Aplica» refà la pàgina; «Cancel·la» la deixa com estava."
+  ],
+  [
+   "L’aspecte de les pàgines",
+   "Color deixa el paper blanc i treu les ombres i el to de la llum, mentre que els segells, les signatures en color i les fotos conserven els colors. Gris dona tons de gris: bo per a llapis i impressió feble. Blanc i negre dona un text negre nítid sobre una pàgina blanca i els fitxers més petits; les fotos de la pàgina es reprodueixen amb punts fins, com en un diari. Com es va fotografiar només adreça la pàgina. El mode triat a la configuració val per a totes les pàgines; una pàgina en pot tenir un de propi, triat a la seva finestra. Mida del paper: amb «Segons la forma del full», un full proper a A4, A5, Letter o Legal pren exactament aquesta forma (i el PDF aquesta mida de pàgina); «Tal com s’ha mesurat» conserva la forma de tiquets i targetes tal com és."
+  ],
+  [
+   "Desar",
+   "PDF posa totes les pàgines en un sol fitxer. JPEG i PNG donen una imatge per pàgina; diverses pàgines es desen en un sol arxiu ZIP. «Mida màxima del fitxer» («Mida màxima de cada imatge» per a JPEG i PNG) ajusta el fitxer al límit d’un lloc web o d’un correu: primer baixa la qualitat de les imatges, i la mida de les pàgines només si cal. Aquí 1 MB són 1.000.000 de bytes, de manera que el fitxer hi cap compti com compti el lloc. Si no es pot deixar tan petit, se us avisa: el blanc i negre o menys pàgines hi ajuden. El nom del fitxer el trieu vosaltres. «Obre en una altra aplicació» passa el fitxer, per exemple a l’editor de PDF per signar-lo o afegir-hi text."
+  ],
+  [
+   "La vostra feina i la privadesa",
+   "Desfés i Refés (Ctrl+Z, Ctrl+Y) recorren cada canvi: pàgines afegides, suprimides, mogudes i girades, les seves cantonades i els seus modes. Mentre treballeu, les pàgines es conserven en aquest navegador: després de tancar la pestanya, «Restaura» a la pantalla d’inici (o «Restaura el treball no desat» a la finestra «Importa») les recupera. El navegador pregunta una vegada si aquest lloc pot fer servir la càmera. Tot es fa al vostre dispositiu: cap foto ni cap pàgina no en surt."
+  ]
+ ]
+}

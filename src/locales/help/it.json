@@ -1,0 +1,32 @@
+{
+ "sections": [
+  [
+   "Per iniziare",
+   "Premi «Avvia la fotocamera» e tieni il telefono sopra un foglio di carta, oppure premi «Apri foto o un PDF» per aggiungere foto di documenti che hai già (anche più insieme) o le pagine di un PDF. Puoi anche trascinare i file sullo scanner o incollare un’immagine con Ctrl+V. Ogni foto diventa una pagina: il foglio viene trovato, raddrizzato e pulito da solo. Tasti: Spazio scatta una foto mentre la fotocamera è accesa, Esc ferma la fotocamera, Ctrl+O apre le foto."
+  ],
+  [
+   "Scattare con la fotocamera",
+   "Il foglio trovato viene contornato sull’immagine della fotocamera. Quando il pulsante «A» è attivo, la foto viene scattata da sola appena il foglio resta fermo per circa un secondo: il contorno si riempie di verde e senti un clic. Poi metti la pagina successiva: viene scattata appena è ferma. Disattiva «A» per scattare ogni foto con il pulsante rotondo. L’immagine piccola in basso mostra l’ultima pagina e quante sono; toccala quando hai finito. Per le pagine migliori: buona luce senza l’ombra netta del telefono, tutto il foglio nell’immagine, il telefono dritto sopra di esso e uno sfondo più scuro della carta. Il pulsante della torcia appare se la fotocamera ne ha una."
+  ],
+  [
+   "Le pagine",
+   "Le pagine sono in ordine. Tocca una pagina per vederla in grande. Trascina una pagina dalla sua maniglia in un altro punto (con il mouse si può trascinare la pagina stessa). Sotto ogni pagina: ruotala, i suoi angoli, eliminala. Nella finestra di una pagina: la precedente e la successiva, ruota a sinistra o a destra, la sua modalità, spostala prima o dopo, eliminala. Tasti lì: ← e → scorrono le pagine, R ruota, Canc elimina, C apre gli angoli. Nell’elenco, la pagina con il focus si sposta con Alt+← e Alt+→, e Canc la elimina. Un segno giallo su una pagina significa che nella foto non è stato trovato nessun foglio e l’intera immagine è la pagina: controlla i suoi angoli."
+  ],
+  [
+   "Gli angoli di una pagina",
+   "«Angoli» mostra la foto con i quattro angoli del foglio. Trascina un angolo sull’angolo del foglio: una lente mostra il punto sotto il dito tre volte più grande. Trascina il centro di un lato per spostare tutto il lato. L’angolo con il focus si sposta con i tasti freccia (con Maiusc dieci volte più veloce). «Trova il foglio» cerca di nuovo il foglio, «L’intera immagine» prende la foto così com’è (uno screenshot, una scansione). «Applica» rifà la pagina; «Annulla» la lascia com’era."
+  ],
+  [
+   "L’aspetto delle pagine",
+   "Colore rende bianca la carta e toglie le ombre e la tinta della luce, mentre timbri, firme a colori e foto mantengono i loro colori. Grigio dà toni di grigio: adatto a matita e stampa sbiadita. Bianco e nero dà un testo nero nitido su una pagina bianca e i file più piccoli; le foto sulla pagina sono rese con puntini fini, come in un giornale. Come fotografato raddrizza soltanto la pagina. La modalità scelta nelle impostazioni vale per tutte le pagine; una pagina può avere la sua, scelta nella sua finestra. Formato della carta: con «In base alla forma del foglio», un foglio vicino ad A4, A5, Letter o Legal prende esattamente quella forma (e il PDF quella dimensione di pagina); «Come misurato» mantiene la forma di scontrini e biglietti così com’è."
+  ],
+  [
+   "Salvare",
+   "PDF mette tutte le pagine in un unico file. JPEG e PNG danno un’immagine per pagina; più pagine vengono salvate in un unico archivio ZIP. «Dimensione massima del file» («Dimensione massima di ogni immagine» per JPEG e PNG) fa stare il file nel limite di un sito o di un’email: prima scende la qualità delle immagini, e la dimensione delle pagine solo se serve. Qui 1 MB è 1.000.000 di byte, così il file va bene comunque conti il sito. Se non può diventare così piccolo, te lo dice: aiutano il bianco e nero o meno pagine. Il nome del file lo scegli tu. «Apri in un’altra app» passa il file, per esempio all’editor PDF per firmarlo o aggiungere testo."
+  ],
+  [
+   "Il tuo lavoro e la privacy",
+   "Annulla e Ripeti (Ctrl+Z, Ctrl+Y) ripercorrono ogni modifica: pagine aggiunte, eliminate, spostate e ruotate, i loro angoli e le modalità. Mentre lavori, le pagine sono conservate in questo browser: dopo aver chiuso la pagina, «Ripristina» nella schermata iniziale (o «Ripristina il lavoro non salvato» nella finestra «Importa») le riporta. Il browser chiede una volta se questo sito può usare la fotocamera. Tutto avviene sul tuo dispositivo: nessuna foto e nessuna pagina lo lascia."
+  ]
+ ]
+}

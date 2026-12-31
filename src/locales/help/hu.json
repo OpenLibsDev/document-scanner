@@ -1,0 +1,32 @@
+{
+ "sections": [
+  [
+   "Első lépések",
+   "Nyomja meg a „Kamera indítása” gombot, és tartsa a telefont egy papírlap fölé, vagy nyomja meg a „Fotók vagy PDF megnyitása” gombot, hogy meglévő dokumentumfotókat (egyszerre többet is) vagy egy PDF oldalait adja hozzá. Fájlokat a szkennerre is húzhat, vagy beilleszthet egy képet a Ctrl+V billentyűkkel. Minden fotóból oldal lesz: a lapot az alkalmazás magától megtalálja, kiegyenesíti és megtisztítja. Billentyűk: a Szóköz fotót készít, amíg a kamera be van kapcsolva, az Esc leállítja a kamerát, a Ctrl+O fotókat nyit meg."
+  ],
+  [
+   "Fotózás a kamerával",
+   "A megtalált lapot keret jelöli a kamera képén. Ha az „A” gomb be van kapcsolva, a fotó magától elkészül, amint a lap nagyjából egy másodpercig mozdulatlan: a keret zölddel telik meg, és kattanás hallható. Ezután tegye oda a következő oldalt: amint megáll, az is elkészül. Kapcsolja ki az „A” gombot, ha minden fotót a kerek gombbal szeretne készíteni. Lent a kis kép az utolsó oldalt és az oldalak számát mutatja; koppintson rá, ha végzett. A legjobb oldalakhoz: jó fény a telefon éles árnyéka nélkül, a teljes lap a képen, a telefon egyenesen fölötte, és a papírnál sötétebb háttér. A zseblámpa gombja akkor jelenik meg, ha a kamerának van ilyen."
+  ],
+  [
+   "Az oldalak",
+   "Az oldalak sorrendben láthatók. Koppintson egy oldalra a nagy nézethez. Egy oldalt a fogantyújánál fogva húzhat máshová (egérrel maga az oldal is húzható). Minden oldal alatt: forgatás, sarkok, törlés. Egy oldal ablakában: előző és következő, forgatás balra vagy jobbra, saját mód, áthelyezés előrébb vagy hátrébb, törlés. Billentyűk ott: a ← és a → lapoz, az R forgat, a Delete töröl, a C megnyitja a sarkokat. A listában a kijelölt oldal az Alt+← és Alt+→ billentyűkkel mozgatható, a Delete pedig törli. A sárga jel egy oldalon azt jelenti, hogy a fotón nem található lap, és a teljes kép az oldal: ellenőrizze a sarkait."
+  ],
+  [
+   "Egy oldal sarkai",
+   "A „Sarkok” a fotót a lap négy sarkával mutatja. Húzzon egy sarkot a lap sarkára: a nagyító háromszoros méretben mutatja a helyet az ujja alatt. Egy él közepét húzva az egész él elmozdul. A kijelölt sarok a nyílbillentyűkkel mozgatható (Shifttel tízszer gyorsabban). A „Lap keresése” újra megkeresi a lapot, „A teljes kép” a fotót úgy veszi, ahogy van (képernyőkép, szkennelt kép). Az „Alkalmaz” újra elkészíti az oldalt; a „Mégse” úgy hagyja, ahogy volt."
+  ],
+  [
+   "Az oldalak megjelenése",
+   "A Színes mód fehérré teszi a papírt, eltávolítja az árnyékokat és a fény színárnyalatát, a pecsétek, a színes aláírások és a fotók pedig megtartják a színüket. A Szürke szürkeárnyalatokat ad: ceruzához és halvány nyomathoz jó. A Fekete-fehér éles fekete szöveget ad fehér oldalon és a legkisebb fájlokat; az oldalon lévő fotók apró pontokkal jelennek meg, mint egy újságban. Az Ahogy lefotózták mód csak kiegyenesíti az oldalt. A beállításokban választott mód minden oldalra érvényes; egy oldalnak lehet sajátja, az ablakában kiválasztva. Papírméret: „A lap alakja szerint” beállításnál az A4, A5, Letter vagy Legal mérethez közeli lap pontosan ezt az alakot kapja (a PDF pedig ezt az oldalméretet); az „Ahogy lemérve” a blokkok és névjegyek alakját változatlanul hagyja."
+  ],
+  [
+   "Mentés",
+   "A PDF minden oldalt egyetlen fájlba tesz. A JPEG és a PNG oldalanként egy képet ad; több oldal egyetlen ZIP-archívumba kerül. A „Legnagyobb fájlméret” (JPEG és PNG esetén „Egy kép legnagyobb mérete”) a fájlt egy webhely vagy e-mail korlátjába illeszti: először a képek minősége csökken, az oldalak mérete csak szükség esetén. Itt 1 MB 1 000 000 bájt, így a fájl belefér, akárhogy számol is a webhely. Ha nem lehet ennyire kicsi, erről értesítést kap: a fekete-fehér mód vagy kevesebb oldal segít. A fájlnevet Ön választja. A „Megnyitás másik alkalmazásban” továbbadja a fájlt, például a PDF-szerkesztőnek aláíráshoz vagy szöveg hozzáadásához."
+  ],
+  [
+   "Az Ön munkája és adatvédelem",
+   "A Visszavonás és az Újra (Ctrl+Z, Ctrl+Y) minden változtatáson végigmegy: hozzáadott, törölt, áthelyezett és elforgatott oldalak, sarkaik és módjaik. Munka közben az oldalak ebben a böngészőben maradnak meg: a böngészőlap bezárása után a kezdőképernyő „Visszaállítás” gombja (vagy az „Importálás” ablak „Nem mentett munka visszaállítása” gombja) visszahozza őket. A böngésző egyszer megkérdezi, hogy ez a webhely használhatja-e a kamerát. Minden az Ön eszközén történik: egyetlen fotó vagy oldal sem hagyja el."
+  ]
+ ]
+}

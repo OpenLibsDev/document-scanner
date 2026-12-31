@@ -1,0 +1,22 @@
+{
+ "h1": "Scanner di documenti",
+ "lead": "Scansiona documenti con la fotocamera del telefono o da foto: il foglio viene trovato e raddrizzato da solo, la carta diventa bianca e il testo nitido, le ombre spariscono. Molte pagine in un unico PDF, o in immagini JPEG o PNG, entro la dimensione del file richiesta da un sito. Gratis, nel browser, non viene caricato nulla.",
+ "faq": [
+  [
+   "Come scansiono un documento con il telefono?",
+   "Apri questa pagina sul telefono, premi «Avvia la fotocamera» e tieni il telefono sopra il foglio. Il foglio viene contornato e, appena resta fermo per un momento, la foto viene scattata da sola. Metti la pagina successiva e viene scattata anche quella. Poi premi «Salva PDF»."
+  ],
+  [
+   "Come rendo un PDF scansionato più piccolo di 1 MB o 2 MB?",
+   "Prima di salvare, scegli la dimensione in «Dimensione massima del file». La qualità delle immagini e, se serve, la dimensione delle pagine scendono solo quanto basta per starci. Le pagine in bianco e nero danno i file più piccoli."
+  ],
+  [
+   "E se i bordi del foglio sono stati trovati male?",
+   "Tocca la pagina, poi «Angoli», e trascina gli angoli sugli angoli del foglio: sotto il dito appare una lente. «Trova il foglio» lo cerca di nuovo, e «L’intera immagine» lascia la foto così com’è."
+  ],
+  [
+   "I miei documenti vengono caricati da qualche parte?",
+   "No. Tutto avviene sul tuo dispositivo. Le pagine sono conservate solo in questo browser, così puoi riaverle dopo aver chiuso la pagina, e il file viene salvato solo dove scegli tu."
+  ]
+ ]
+}

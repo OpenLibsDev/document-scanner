@@ -1,0 +1,32 @@
+{
+ "sections": [
+  [
+   "Erste Schritte",
+   "Drücken Sie „Kamera starten“ und halten Sie das Handy über ein Blatt Papier, oder drücken Sie „Fotos oder PDF öffnen“, um vorhandene Fotos von Dokumenten (auch mehrere auf einmal) oder die Seiten eines PDFs hinzuzufügen. Sie können Dateien auch auf den Scanner ziehen oder ein Bild mit Strg+V einfügen. Jedes Foto wird zu einer Seite: Das Blatt darin wird von selbst gefunden, begradigt und gesäubert. Tasten: Die Leertaste nimmt ein Bild auf, solange die Kamera läuft, Esc schaltet die Kamera aus, Strg+O öffnet Fotos."
+  ],
+  [
+   "Aufnehmen mit der Kamera",
+   "Das gefundene Blatt wird über dem Kamerabild umrandet. Ist der Knopf „A“ an, wird das Bild von selbst aufgenommen, sobald das Blatt etwa eine Sekunde stillliegt: Der Rand füllt sich grün, und Sie hören ein Klicken. Legen Sie dann die nächste Seite hin: Sie wird aufgenommen, sobald sie stillliegt. Schalten Sie „A“ aus, um jedes Bild mit dem runden Knopf aufzunehmen. Das kleine Bild unten zeigt die letzte Seite und wie viele es sind; tippen Sie darauf, wenn Sie fertig sind. Für die besten Seiten: gutes Licht ohne harten Schatten des Handys, das ganze Blatt im Bild, das Handy gerade darüber und ein Hintergrund, der dunkler ist als das Papier. Der Knopf für die Taschenlampe erscheint, wenn die Kamera eine hat."
+  ],
+  [
+   "Die Seiten",
+   "Die Seiten stehen der Reihe nach. Tippen Sie auf eine Seite, um sie groß zu sehen. Ziehen Sie eine Seite an ihrem Griff an eine andere Stelle (mit der Maus lässt sich die Seite selbst ziehen). Unter jeder Seite: drehen, ihre Ecken, löschen. Im Fenster einer Seite: die vorherige und die nächste, nach links oder rechts drehen, ein eigener Modus, nach vorn oder hinten verschieben, löschen. Tasten dort: ← und → blättern durch die Seiten, R dreht, Entf löscht, C öffnet die Ecken. In der Liste wird eine Seite im Fokus mit Alt+← und Alt+→ verschoben, und Entf löscht sie. Ein gelbes Zeichen auf einer Seite bedeutet, dass im Foto kein Blatt gefunden wurde und das ganze Bild die Seite ist: Prüfen Sie ihre Ecken."
+  ],
+  [
+   "Die Ecken einer Seite",
+   "„Ecken“ zeigt das Foto mit den vier Ecken des Blattes. Ziehen Sie eine Ecke auf die Ecke des Blattes: Eine Lupe zeigt die Stelle unter dem Finger dreimal größer. Ziehen Sie die Mitte einer Kante, um die ganze Kante zu verschieben. Eine Ecke im Fokus bewegt sich mit den Pfeiltasten (mit Umschalt zehnmal schneller). „Blatt finden“ sucht das Blatt erneut, „Das ganze Bild“ nimmt das Foto, wie es ist (ein Screenshot, ein Scan). „Übernehmen“ erstellt die Seite neu, „Abbrechen“ lässt sie, wie sie war."
+  ],
+  [
+   "Aussehen der Seiten",
+   "Farbe macht das Papier weiß und entfernt Schatten und den Farbstich des Lichts, während Stempel, farbige Unterschriften und Fotos ihre Farben behalten. Graustufen ergeben Grautöne: gut für Bleistift und blassen Druck. Schwarzweiß ergibt klaren schwarzen Text auf einer weißen Seite und die kleinsten Dateien; Fotos auf der Seite werden mit feinen Punkten wiedergegeben, wie in einer Zeitung. „Wie fotografiert“ begradigt die Seite nur. Der in den Einstellungen gewählte Modus gilt für alle Seiten; eine Seite kann einen eigenen haben, gewählt in ihrem Fenster. Papierformat: Mit „Nach der Form des Blattes“ erhält ein Blatt nahe A4, A5, Letter oder Legal genau diese Form (und das PDF diese Seitengröße); „Wie gemessen“ behält die Form von Kassenbons und Karten, wie sie ist."
+  ],
+  [
+   "Speichern",
+   "PDF legt alle Seiten in eine Datei. JPEG und PNG ergeben ein Bild je Seite; mehrere Seiten werden in einem ZIP-Archiv gespeichert. „Dateigröße höchstens“ (bei JPEG und PNG „Jedes Bild höchstens“) passt die Datei an die Grenze einer Website oder E-Mail an: Zuerst sinkt die Qualität der Bilder, die Größe der Seiten nur, wenn nötig. Hier ist 1 MB gleich 1.000.000 Bytes, sodass die Datei passt, wie auch immer eine Website zählt. Lässt sie sich nicht so klein machen, wird es Ihnen gesagt: Schwarzweiß oder weniger Seiten helfen. Den Dateinamen legen Sie fest. „In einer anderen App öffnen“ gibt die Datei weiter, zum Beispiel an den PDF-Editor, um sie zu unterschreiben oder Text hinzuzufügen."
+  ],
+  [
+   "Ihre Arbeit und Datenschutz",
+   "Rückgängig und Wiederholen (Strg+Z, Strg+Y) gehen durch jede Änderung: hinzugefügte, gelöschte, verschobene und gedrehte Seiten, ihre Ecken und Modi. Die Seiten werden während der Arbeit in diesem Browser aufbewahrt: Nach dem Schließen der Seite holt „Wiederherstellen“ auf dem Startbildschirm (oder „Nicht gespeicherte Arbeit wiederherstellen“ im Fenster „Import“) sie zurück. Der Browser fragt einmal, ob diese Website die Kamera nutzen darf. Alles geschieht auf Ihrem Gerät: Kein Foto und keine Seite verlässt es."
+  ]
+ ]
+}

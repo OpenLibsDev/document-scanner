@@ -1,0 +1,22 @@
+{
+ "h1": "Dokumentumszkenner",
+ "lead": "Szkenneljen dokumentumokat a telefon kamerájával vagy fotókból: a lapot az alkalmazás magától megtalálja és kiegyenesíti, a papír fehér, a szöveg éles lesz, árnyékok nélkül. Sok oldal egyetlen PDF-ben vagy JPEG, illetve PNG képekben, a webhely által kért fájlméreten belül. Ingyenes, a böngészőben fut, semmi sem kerül feltöltésre.",
+ "faq": [
+  [
+   "Hogyan szkennelhetek be egy dokumentumot telefonnal?",
+   "Nyissa meg ezt az oldalt a telefonján, nyomja meg a „Kamera indítása” gombot, és tartsa a telefont a lap fölé. A lapot keret jelöli, és amint egy pillanatra mozdulatlan, a fotó magától elkészül. Tegye oda a következő oldalt, és az is elkészül. Ezután nyomja meg a „PDF mentése” gombot."
+  ],
+  [
+   "Hogyan lesz a szkennelt PDF kisebb 1 MB-nál vagy 2 MB-nál?",
+   "Mentés előtt válassza ki a méretet a „Legnagyobb fájlméret” mezőben. A képek minősége és szükség esetén az oldalak mérete csak annyira csökken, hogy a fájl beférjen. A fekete-fehér oldalak adják a legkisebb fájlokat."
+  ],
+  [
+   "Mi a teendő, ha a lap szélei rosszul lettek megtalálva?",
+   "Koppintson az oldalra, majd a „Sarkok” gombra, és húzza a sarkokat a lap sarkaira: az ujja alatt nagyító jelenik meg. A „Lap keresése” újra megkeresi, „A teljes kép” pedig változatlanul hagyja a fotót."
+  ],
+  [
+   "Feltöltődnek valahova a dokumentumaim?",
+   "Nem. Minden az Ön eszközén történik. Az oldalak csak ebben a böngészőben maradnak meg, hogy a böngészőlap bezárása után is visszakaphassa őket, a fájl pedig csak oda kerül, ahová Ön menti."
+  ]
+ ]
+}

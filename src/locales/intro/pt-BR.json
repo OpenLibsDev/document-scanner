@@ -1,0 +1,22 @@
+{
+ "h1": "Scanner de documentos",
+ "lead": "Digitalize documentos com a câmera do celular ou a partir de fotos: a folha é encontrada e endireitada sozinha, o papel fica branco e o texto nítido, as sombras somem. Muitas páginas em um só PDF, ou em imagens JPEG ou PNG, dentro do tamanho de arquivo que um site pede. Grátis, no navegador, nada é enviado.",
+ "faq": [
+  [
+   "Como digitalizo um documento com o celular?",
+   "Abra esta página no celular, toque em “Ligar a câmera” e segure o celular sobre a folha. A folha ganha um contorno e, assim que fica parada por um instante, a foto é tirada sozinha. Coloque a próxima página e ela também é fotografada. Depois toque em “Salvar PDF”."
+  ],
+  [
+   "Como deixo um PDF digitalizado com menos de 1 MB ou 2 MB?",
+   "Antes de salvar, escolha o tamanho em “Tamanho máximo do arquivo”. A qualidade das imagens e, se for preciso, o tamanho das páginas caem só o necessário para caber. As páginas em preto e branco dão os menores arquivos."
+  ],
+  [
+   "E se as bordas da folha forem encontradas errado?",
+   "Toque na página, depois em “Cantos”, e arraste os cantos até os cantos da folha: uma lupa aparece sob o seu dedo. “Encontrar a folha” procura de novo, e “A imagem inteira” mantém a foto como está."
+  ],
+  [
+   "Meus documentos são enviados para algum lugar?",
+   "Não. Tudo é feito no seu dispositivo. As páginas ficam guardadas só neste navegador, para que você possa recuperá-las depois de fechar a página, e o arquivo é salvo só onde você escolher."
+  ]
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "sections": [
+  [
+   "Para começar",
+   "Toque em “Ligar a câmera” e segure o celular sobre uma folha de papel, ou toque em “Abrir fotos ou um PDF” para adicionar fotos de documentos que você já tem (várias de uma vez) ou as páginas de um PDF. Você também pode soltar arquivos no scanner ou colar uma imagem com Ctrl+V. Cada foto vira uma página: a folha é encontrada, endireitada e limpa sozinha. Teclas: Espaço tira uma foto enquanto a câmera está ligada, Esc desliga a câmera, Ctrl+O abre fotos."
+  ],
+  [
+   "Tirar fotos com a câmera",
+   "A folha encontrada ganha um contorno sobre a imagem da câmera. Com o botão “A” ligado, a foto é tirada sozinha assim que a folha fica parada por cerca de um segundo: o contorno se enche de verde e você ouve um clique. Depois coloque a próxima página: ela é fotografada assim que fica parada. Desligue “A” para tirar cada foto com o botão redondo. A imagem pequena embaixo mostra a última página e quantas são; toque nela quando terminar. Para as melhores páginas: boa luz sem a sombra forte do celular, a folha inteira na imagem, o celular reto sobre ela e um fundo mais escuro que o papel. O botão da lanterna aparece quando a câmera tem uma."
+  ],
+  [
+   "As páginas",
+   "As páginas ficam em ordem. Toque em uma página para vê-la grande. Arraste uma página pela alça para outro lugar (com o mouse, dá para arrastar a própria página). Embaixo de cada página: girar, os cantos, excluir. Na janela de uma página: a anterior e a próxima, girar para a esquerda ou para a direita, o modo próprio dela, mover para antes ou para depois, excluir. Teclas ali: ← e → passam as páginas, R gira, Delete exclui, C abre os cantos. Na lista, a página em foco se move com Alt+← e Alt+→, e Delete a exclui. Uma marca amarela em uma página significa que nenhuma folha foi encontrada na foto e que a imagem inteira é a página: confira os cantos."
+  ],
+  [
+   "Os cantos de uma página",
+   "“Cantos” mostra a foto com os quatro cantos da folha. Arraste um canto até o canto da folha: uma lupa mostra o ponto sob o seu dedo três vezes maior. Arraste o meio de um lado para mover o lado inteiro. O canto em foco se move com as setas (com Shift, dez vezes mais rápido). “Encontrar a folha” procura a folha de novo, “A imagem inteira” usa a foto como está (uma captura de tela, um scan). “Aplicar” refaz a página; “Cancelar” a deixa como estava."
+  ],
+  [
+   "A aparência das páginas",
+   "Cor deixa o papel branco e tira as sombras e o tom da luz, enquanto carimbos, assinaturas coloridas e fotos mantêm suas cores. Cinza dá tons de cinza: bom para lápis e impressão fraca. Preto e branco dá texto preto nítido em uma página branca e os menores arquivos; as fotos da página são reproduzidas com pontos finos, como em um jornal. Como fotografado só endireita a página. O modo escolhido nas configurações vale para todas as páginas; uma página pode ter o seu, escolhido na janela dela. Tamanho do papel: com “Pela forma da folha”, uma folha próxima de A4, A5, Letter ou Legal fica exatamente com essa forma (e o PDF com esse tamanho de página); “Como medido” mantém a forma de recibos e cartões como está."
+  ],
+  [
+   "Salvar",
+   "PDF coloca todas as páginas em um só arquivo. JPEG e PNG dão uma imagem por página; várias páginas são salvas em um só arquivo ZIP. “Tamanho máximo do arquivo” (“Tamanho máximo de cada imagem” para JPEG e PNG) faz o arquivo caber no limite de um site ou de um e-mail: primeiro cai a qualidade das imagens, e o tamanho das páginas só se for preciso. Aqui 1 MB são 1.000.000 bytes, então o arquivo cabe do jeito que o site contar. Se não der para ficar tão pequeno, você é avisado: preto e branco ou menos páginas ajudam. O nome do arquivo é você quem escolhe. “Abrir em outro aplicativo” passa o arquivo adiante, por exemplo para o editor de PDF, para assiná-lo ou adicionar texto."
+  ],
+  [
+   "Seu trabalho e a privacidade",
+   "Desfazer e Refazer (Ctrl+Z, Ctrl+Y) percorrem cada mudança: páginas adicionadas, excluídas, movidas e giradas, seus cantos e modos. Enquanto você trabalha, as páginas ficam guardadas neste navegador: depois de fechar a página, “Restaurar” na tela inicial (ou “Restaurar trabalho não salvo” na janela “Importar”) as traz de volta. O navegador pergunta uma vez se este site pode usar a câmera. Tudo é feito no seu dispositivo: nenhuma foto e nenhuma página sai dele."
+  ]
+ ]
+}

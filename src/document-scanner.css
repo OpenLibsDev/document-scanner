@@ -1,0 +1,168 @@
+/* document-scanner: the camera with the sheet outlined, the pages, the file, the window of a page (its corners) */
+
+/* ----- the stage ----- */
+.ds-stage { position: relative; border-radius: var(--bs-border-radius-lg); overflow: hidden; background: var(--bs-tertiary-bg); }
+.ds-stage[data-view="start"] { border: 2px dashed var(--bs-border-color); }
+.ds-stage.ds-drop { border-color: var(--bs-primary); background: var(--bs-primary-bg-subtle); }
+.ds-start { display: flex; flex-direction: column; align-items: center; text-align: center; gap: .75rem; padding: 2rem 1rem; }
+.ds-start-icon { font-size: 3.5rem; line-height: 1; color: var(--bs-primary); }
+.ds-start-text { max-width: 34rem; margin: 0; font-size: 1.05rem; }
+.ds-start-btns { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; }
+.ds-start-btns .btn, .ds-tools .btn { white-space: normal; }
+.ds-restore { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .5rem; padding: .5rem .75rem; max-width: 34rem; text-align: start; }
+.ds-restore-text { flex: 1 1 12rem; min-width: 0; }
+
+/* the camera: the whole picture, of its own shape (what is seen is what is taken); the outline lies over it */
+.ds-cam { position: relative; width: 100%; background: #000; border-radius: var(--bs-border-radius); overflow: hidden; }
+/* the picture above the buttons, never under them: the whole sheet stays in sight */
+.ds-cam-view { position: relative; width: 100%; aspect-ratio: 3 / 4; max-height: calc(100vh - 9rem); max-height: calc(100svh - 9rem); margin: 0 auto; }
+@media (min-width: 576px) { .ds-cam-view { aspect-ratio: 4 / 3; } }
+.ds-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
+.ds-marks { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.ds-flash { position: absolute; inset: 0; pointer-events: none; background: #fff; opacity: 0; }
+.ds-flash.ds-on { animation: ds-flash .4s ease-out; }
+@keyframes ds-flash { from { opacity: .7; } to { opacity: 0; } }
+.ds-cam-top { position: absolute; top: .5rem; left: 3.5rem; right: 3.5rem; display: flex; justify-content: center; pointer-events: none; }
+.ds-pill { display: inline-flex; align-items: center; gap: .4rem; max-width: 100%; padding: .25rem .7rem; border-radius: 2rem; background: rgba(0, 0, 0, .6); color: #fff; font-size: .85rem; line-height: 1.3; }
+.ds-pill > span:last-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ds-dot { flex: 0 0 auto; width: .55rem; height: .55rem; border-radius: 50%; background: #adb5bd; }
+.ds-pill[data-state="look"] .ds-dot { background: #fff; animation: ds-pulse 1.4s infinite; }
+.ds-pill[data-state="found"] .ds-dot { background: #20c997; }
+.ds-pill[data-state="hold"] .ds-dot { background: #20c997; animation: ds-pulse .6s infinite; }
+.ds-pill[data-state="busy"] .ds-dot, .ds-pill[data-state="taken"] .ds-dot { background: #ffc107; }
+@keyframes ds-pulse { 0%, 100% { opacity: 1; } 50% { opacity: .3; } }
+.ds-cam-switch { position: absolute; top: .4rem; inset-inline-end: .5rem; }
+.ds-cam-bar { display: flex; justify-content: center; align-items: center; gap: .65rem; padding: .7rem .5rem; }
+.ds-round { display: inline-flex; align-items: center; justify-content: center; flex: 0 0 auto; width: 2.9rem; height: 2.9rem; padding: 0; border-radius: 50%; border: 0;
+  background: rgba(0, 0, 0, .55); color: #fff; font-size: 1.2rem; }
+.ds-round:hover, .ds-round:focus-visible { background: rgba(0, 0, 0, .78); color: #fff; }
+.ds-round[aria-pressed="true"] { background: #ffc107; color: #000; }
+.ds-round-sm { width: 2.5rem; height: 2.5rem; font-size: 1.05rem; }
+.ds-auto-a { font-weight: 800; font-size: 1.05rem; line-height: 1; }
+.ds-auto[aria-pressed="false"] .ds-auto-a { text-decoration: line-through; opacity: .8; }
+/* the shutter: a white ring with a white disc */
+.ds-shutter { position: relative; flex: 0 0 auto; width: 4.2rem; height: 4.2rem; padding: 0; border-radius: 50%; border: 4px solid #fff; background: transparent;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, .35), inset 0 0 0 1px rgba(0, 0, 0, .35); }
+.ds-shutter > span { position: absolute; inset: 4px; border-radius: 50%; background: #fff; transition: transform .1s; }
+.ds-shutter:active > span { transform: scale(.88); }
+.ds-shutter:focus-visible { outline: 3px solid var(--bs-primary); outline-offset: 3px; }
+.ds-shutter:disabled { opacity: .5; }
+/* the last page taken: a tap shows the pages */
+.ds-shot { position: relative; flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; width: 2.9rem; height: 2.9rem; padding: 0;
+  border: 2px solid #fff; border-radius: .5rem; background: rgba(0, 0, 0, .55); color: #fff; overflow: visible; }
+.ds-shot img { width: 100%; height: 100%; object-fit: cover; border-radius: .35rem; }
+.ds-shot:disabled { opacity: .45; }
+.ds-shot-n { position: absolute; top: -.5rem; inset-inline-end: -.5rem; min-width: 1.3rem; height: 1.3rem; padding: 0 .3rem; border-radius: 1rem; background: var(--bs-primary); color: #fff;
+  font-size: .75rem; font-weight: 700; line-height: 1.3rem; text-align: center; }
+.ds-shot:disabled .ds-shot-n { display: none; }
+@media (max-width: 359.98px) {
+  .ds-cam-bar { gap: .35rem; }
+  .ds-round, .ds-shot { width: 2.45rem; height: 2.45rem; font-size: 1rem; }
+  .ds-shutter { width: 3.6rem; height: 3.6rem; }
+}
+.ds-busy { display: flex; align-items: center; gap: .5rem; margin-top: .5rem; font-weight: 600; font-size: .9rem; }
+
+.ds-tools { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: .25rem; }
+.ds-status { margin-top: .5rem; min-height: 1.25rem; }
+.ds-status:empty { display: none; }
+
+/* ----- the pages ----- */
+.ds-pages { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(6.25rem, 1fr)); gap: .75rem; }
+.ds-pages:empty { display: none; }
+.ds-page { position: relative; display: flex; flex-direction: column; min-width: 0; border: 1px solid var(--bs-border-color); border-radius: var(--bs-border-radius); background: var(--bs-body-bg);
+  user-select: none; -webkit-user-select: none; }
+.ds-page.ds-new { animation: ds-new 1.2s ease-out; }
+@keyframes ds-new { from { box-shadow: 0 0 0 .3rem rgba(var(--bs-primary-rgb), .45); } to { box-shadow: 0 0 0 0 rgba(var(--bs-primary-rgb), 0); } }
+.ds-page-open { position: relative; display: flex; align-items: center; justify-content: center; aspect-ratio: 3 / 4; width: 100%; min-height: 0; overflow: hidden; padding: .35rem; border: 0;
+  border-radius: var(--bs-border-radius) var(--bs-border-radius) 0 0; background: var(--bs-tertiary-bg); }
+.ds-page-open:focus-visible { outline: 3px solid var(--bs-primary); outline-offset: -3px; }
+.ds-page-open img { display: block; max-width: 100%; max-height: 100%; object-fit: contain; box-shadow: 0 1px 4px rgba(0, 0, 0, .25); background: #fff; }
+.ds-page-open img[src=""], .ds-page-open img:not([src]) { visibility: hidden; }
+.ds-page-busy { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; color: var(--bs-secondary-color); }
+.ds-page-n { position: absolute; top: .3rem; inset-inline-start: .3rem; min-width: 1.45rem; height: 1.45rem; padding: 0 .35rem; border-radius: 1rem;
+  background: rgba(var(--bs-dark-rgb), .75); color: #fff; font-size: .78rem; font-weight: 700; line-height: 1.45rem; text-align: center; }
+.ds-page-mode { position: absolute; bottom: .3rem; inset-inline-end: .3rem; display: inline-flex; align-items: center; justify-content: center; width: 1.45rem; height: 1.45rem;
+  border-radius: 50%; background: rgba(var(--bs-dark-rgb), .6); color: #fff; font-size: .75rem; }
+.ds-page-mode.ds-own { background: var(--bs-primary); }
+.ds-page-whole { position: absolute; bottom: .3rem; inset-inline-start: .3rem; display: inline-flex; align-items: center; justify-content: center; width: 1.45rem; height: 1.45rem;
+  border-radius: 50%; background: #ffc107; color: #000; font-size: .75rem; }
+.ds-page-bar { display: flex; justify-content: space-between; border-top: 1px solid var(--bs-border-color); }
+.ds-page-btn { flex: 1 1 0; min-width: 0; display: inline-flex; align-items: center; justify-content: center; height: 2rem; padding: 0; border: 0; background: none;
+  color: var(--bs-secondary-color); font-size: .95rem; }
+.ds-page-btn:hover, .ds-page-btn:focus-visible { color: var(--bs-emphasis-color); background: var(--bs-secondary-bg); }
+.ds-page-del:hover, .ds-page-del:focus-visible { color: var(--bs-danger); }
+.ds-grip { cursor: grab; touch-action: none; }
+/* moving a page: it follows the pointer, a gap shows where it goes */
+.ds-page.ds-dragging { opacity: .35; }
+.ds-ghost { position: fixed; z-index: 1080; pointer-events: none; opacity: .92; transform: rotate(-2deg); box-shadow: 0 .5rem 1.5rem rgba(0, 0, 0, .35); }
+.ds-page.ds-before::before, .ds-page.ds-after::after { content: ""; position: absolute; top: 0; bottom: 0; width: 4px; border-radius: 2px; background: var(--bs-primary); }
+.ds-page.ds-before::before { inset-inline-start: -.5rem; }
+.ds-page.ds-after::after { inset-inline-end: -.5rem; }
+.ds-pages-hint { flex: 1 1 14rem; }
+
+/* ----- the file ----- */
+.ds-save-grid { display: grid; grid-template-columns: auto minmax(9rem, 13rem) minmax(10rem, 1fr); gap: .75rem; align-items: start; }
+@media (max-width: 767.98px) { .ds-save-grid { grid-template-columns: 1fr 1fr; } .ds-save-name { grid-column: 1 / -1; } }
+@media (max-width: 399.98px) { .ds-save-grid { grid-template-columns: 1fr; } }
+.ds-formats .btn { min-width: 3.4rem; }
+.ds-unit { max-width: 5.5rem; }
+.ds-save-btns { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .85rem; }
+.ds-save-btns .btn { white-space: normal; }
+.ds-progress { height: .5rem; margin-top: .75rem; }
+.ds-save-result { margin-top: .5rem; }
+.ds-save-result:empty { display: none; }
+
+/* ----- the settings ----- */
+.ds-modes { display: grid; gap: .4rem; }
+.ds-mode { display: flex; align-items: flex-start; gap: .6rem; padding: .5rem .65rem; border: 1px solid var(--bs-border-color); border-radius: var(--bs-border-radius); cursor: pointer; margin: 0; }
+.ds-mode > .bi { flex: 0 0 auto; font-size: 1.15rem; line-height: 1.25; color: var(--bs-secondary-color); }
+.ds-mode-text { display: flex; flex-direction: column; min-width: 0; }
+.ds-mode-name { font-weight: 600; font-size: .9rem; line-height: 1.25; }
+.ds-mode-desc { font-size: .78rem; color: var(--bs-secondary-color); line-height: 1.3; }
+.ds-mode:hover { background: var(--bs-tertiary-bg); }
+.btn-check:checked + .ds-mode { border-color: var(--bs-primary); background: var(--bs-primary-bg-subtle); box-shadow: inset 0 0 0 1px var(--bs-primary); }
+.btn-check:checked + .ds-mode > .bi { color: var(--bs-primary-text-emphasis); }
+.btn-check:focus-visible + .ds-mode { outline: 3px solid rgba(var(--bs-primary-rgb), .5); outline-offset: 1px; }
+
+/* ----- the window of a page ----- */
+.ds-pm-head { gap: .5rem; flex-wrap: nowrap; }
+.ds-pm-head .modal-title { flex: 1 1 auto; min-width: 0; }
+.ds-pm-views { flex: 0 0 auto; }
+.ds-pm-body { display: flex; align-items: center; justify-content: center; padding: .75rem; background: var(--bs-tertiary-bg); min-height: 0; }
+.ds-pm-page { position: relative; display: flex; align-items: center; justify-content: center; width: 100%; height: 100%; }
+.ds-pm-page img { display: block; max-width: 100%; max-height: calc(100vh - 13rem); object-fit: contain; background: #fff; box-shadow: 0 2px 10px rgba(0, 0, 0, .3); }
+.ds-pm-busy { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; background: rgba(var(--bs-body-bg-rgb), .45); }
+@media (max-width: 991.98px) {
+  .ds-pm .modal-body { flex: 1 1 auto; }
+  .ds-pm-page img { max-height: calc(100dvh - 11.5rem); }
+}
+.ds-pm-foot { display: block; padding: .5rem .75rem; }
+.ds-pm-tools { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; width: 100%; margin: 0; }
+.ds-pm-modes .btn { display: inline-flex; align-items: center; gap: .3rem; }
+@media (max-width: 575.98px) { .ds-pm-label { display: none; } .ds-pm-views .btn > span { display: none; } .ds-pm-views .btn > .bi { margin: 0 !important; } }
+/* the corners: the photo whole, darker outside the sheet, the corners as large round handles */
+.ds-pm-corners { display: flex; align-items: center; justify-content: center; width: 100%; height: 100%; }
+.ds-crop { position: relative; display: inline-block; line-height: 0; touch-action: none; user-select: none; -webkit-user-select: none; max-width: 100%; }
+.ds-crop img { display: block; max-width: 100%; max-height: calc(100vh - 14rem); width: auto; height: auto; pointer-events: none; }
+@media (max-width: 991.98px) { .ds-crop img { max-height: calc(100dvh - 13rem); } }
+.ds-crop-svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; cursor: crosshair; }
+.ds-crop-shade { fill: rgba(0, 0, 0, .45); pointer-events: none; }
+.ds-crop-edge { fill: rgba(var(--bs-primary-rgb), .08); stroke: #0d6efd; stroke-width: 2.5; vector-effect: non-scaling-stroke; pointer-events: none; }
+.ds-dot-h { fill: rgba(255, 255, 255, .25); stroke: #fff; stroke-width: 3; vector-effect: non-scaling-stroke; cursor: grab; filter: drop-shadow(0 0 2px rgba(0, 0, 0, .7)); }
+.ds-dot-h:focus { outline: none; }
+.ds-dot-h:focus-visible, .ds-dot-h.ds-active { stroke: #ffc107; fill: rgba(255, 193, 7, .3); }
+.ds-mid-h { fill: #fff; stroke: #0d6efd; stroke-width: 2; vector-effect: non-scaling-stroke; cursor: grab; }
+.ds-loupe { position: absolute; width: 7.5rem; height: 7.5rem; border-radius: 50%; border: 3px solid #fff; box-shadow: 0 2px 10px rgba(0, 0, 0, .55); pointer-events: none; background: #000; }
+.ds-crop-hint { flex: 1 1 100%; }
+
+@media (prefers-reduced-motion: reduce) {
+  .ds-flash.ds-on, .ds-page.ds-new, .ds-pill .ds-dot { animation: none; }
+  .ds-shutter > span { transition: none; }
+}
+
+/* right-to-left languages: the arrows are mirrored, so the page before points right, the page after left, and "open in another app" up and to the left */
+[dir="rtl"] .ds-flip { display: inline-block; transform: scaleX(-1); }
+
+/* "New scan" stays on one line; on a narrow phone it is an icon, and its words show while it asks "Sure?" */
+#dsNewBtn { white-space: nowrap; }
+@media (max-width: 419.98px) { #dsNewBtn:not(.ds-sure) > span { display: none; } }
